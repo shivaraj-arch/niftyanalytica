@@ -152,6 +152,43 @@ function escapeCsv(value) {
   return `"${stringValue.replace(/"/g, '""')}"`;
 }
 
+// The summary column is quoted and carries commas, so fields cannot be split
+// naively when we need to read the flow columns back out.
+function csvFields(line) {
+  const fields = [];
+  let field = "";
+  let inQuotes = false;
+  for (let index = 0; index < line.length; index += 1) {
+    const char = line[index];
+    if (inQuotes) {
+      if (char === '"') {
+        if (line[index + 1] === '"') {
+          field += '"';
+          index += 1;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        field += char;
+      }
+      continue;
+    }
+    if (char === '"') {
+      inQuotes = true;
+    } else if (char === ",") {
+      fields.push(field);
+      field = "";
+    } else {
+      field += char;
+    }
+  }
+  fields.push(field);
+  return fields;
+}
+
+const DATE_COLUMN = 0;
+const FII_DII_DATE_COLUMN = 9;
+
 async function loadExistingRows() {
   try {
     const existing = await fs.readFile(HISTORY_FILE, "utf8");
@@ -195,25 +232,63 @@ async function main() {
     "diiNetCrores",
   ].join(",");
 
-  const rowValue = [
-    parsed.date,
-    parsed.archiveFile,
-    parsed.lastModified,
-    parsed.summary,
-    parsed.tradedValueCrores,
-    parsed.tradedQuantityLakhs,
-    parsed.numberOfTrades,
-    parsed.totalMarketCapitalisationCrores,
-    parsed.ffmcCrores,
-    parsed.fiiDiiDate,
-    parsed.fiiNetCrores,
-    parsed.diiNetCrores,
+  const buildRow = (row) => [
+    row.date,
+    row.archiveFile,
+    row.lastModified,
+    row.summary,
+    row.tradedValueCrores,
+    row.tradedQuantityLakhs,
+    row.numberOfTrades,
+    row.totalMarketCapitalisationCrores,
+    row.ffmcCrores,
+    row.fiiDiiDate,
+    row.fiiNetCrores,
+    row.diiNetCrores,
   ].map(escapeCsv).join(",");
 
   const existingRows = await loadExistingRows();
   const dataRows = existingRows.filter((line, index) => index > 0);
   const rowPrefix = `${escapeCsv(parsed.date)},`;
-  const nextRows = [header, ...dataRows.filter((line) => !line.startsWith(rowPrefix)), rowValue];
+  const keptRows = dataRows.filter((line) => !line.startsWith(rowPrefix));
+
+  // FII/DII belongs to the session it was traded in, not to the run that first
+  // saw it. NSE publishes flows only after the close and sometimes a day late,
+  // so a run would pick up the previous session's figures and store them under
+  // its own collection date -- giving the chart, which labels bars by
+  // fiiDiiDate, two bars for the same day with identical values. That happened
+  // on 02-Dec-2026 and three times in May.
+  //
+  // So: if some row already owns this trade date, this row records no flows. If
+  // not, the figures go to the row whose own date is that trade date, which
+  // also backfills a row that was left blank while NSE was late. Only when no
+  // such row exists do they stay here.
+  const tradeDate = String(parsed.fiiDiiDate || "").trim();
+  const alreadyRecorded = tradeDate
+    && keptRows.some((line) => csvFields(line)[FII_DII_DATE_COLUMN] === tradeDate);
+  const ownerIndex = tradeDate && !alreadyRecorded
+    ? keptRows.findIndex((line) => csvFields(line)[DATE_COLUMN] === tradeDate)
+    : -1;
+
+  if (alreadyRecorded || ownerIndex !== -1) {
+    parsed.fiiDiiDate = "";
+    parsed.fiiNetCrores = 0;
+    parsed.diiNetCrores = 0;
+  }
+
+  if (ownerIndex !== -1) {
+    const fields = csvFields(keptRows[ownerIndex]);
+    fields[FII_DII_DATE_COLUMN] = tradeDate;
+    fields[10] = String(snapshotMetrics.fiiNetCrores);
+    fields[11] = String(snapshotMetrics.diiNetCrores);
+    keptRows[ownerIndex] = fields.map(escapeCsv).join(",");
+    console.log(`Filed FII/DII for ${tradeDate} against its own session row.`);
+  } else if (alreadyRecorded) {
+    console.log(`FII/DII for ${tradeDate} already recorded; leaving this row's flows empty.`);
+  }
+
+  const rowValue = buildRow(parsed);
+  const nextRows = [header, ...keptRows, rowValue];
 
   await fs.mkdir(path.dirname(HISTORY_FILE), { recursive: true });
   await fs.writeFile(HISTORY_FILE, `${nextRows.join("\n")}\n`, "utf8");

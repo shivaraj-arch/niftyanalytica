@@ -856,11 +856,29 @@ const renderOptionChainMarketActivity = () => {
   // Label from fiiDiiDate, not date: NSE publishes flows only after the close,
   // so the row collected on day X carries day X-1's figures. Labelling by date
   // showed every bar a trading session late, and more after a long weekend.
+  // One bar per trade date. While NSE was late publishing, a run stored the
+  // previous session's flows under its own collection date, so two rows carried
+  // the same fiiDiiDate and the chart drew that day twice with identical values
+  // -- 02-Dec-2026, and three times in May. The writer no longer creates these,
+  // and keeping the first occurrence renders the history already on disk
+  // correctly without rewriting it. Rows carrying no flow date are dropped
+  // rather than falling back to their collection date, which is what put a
+  // session's bar under the wrong day in the first place.
+  const seenFiiDiiDates = new Set();
+  const fiiDiiRows = rows.filter((row) => {
+    const tradeDate = String(row.fiiDiiDate || '').trim();
+    if (!tradeDate || seenFiiDiiDates.has(tradeDate)) {
+      return false;
+    }
+    seenFiiDiiDates.add(tradeDate);
+    return true;
+  });
+
   renderGroupedSeriesChart(
     'optionChainFiiDiiChart',
-    rows,
+    fiiDiiRows,
     (row) => ({
-      label: formatArchiveDateLabel(row.fiiDiiDate || row.date),
+      label: formatArchiveDateLabel(row.fiiDiiDate),
       series: OPTION_CHAIN_FII_DII_SERIES.map((series) => ({
         value: parseNumber(row[series.key]),
         color: series.color,
