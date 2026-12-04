@@ -8,7 +8,14 @@ const AI_REFRESH_HOURS = [6, 9, 12, 15, 18, 21];
 const REALTIME_REFRESH_MS = 60 * 1000;
 const MARKET_TAPE_REFRESH_MS = 3 * 60 * 1000;
 const IST_TIMEZONE = 'Asia/Kolkata';
-const STALE_SNAPSHOT_MAX_AGE_MS = 36 * 60 * 60 * 1000;
+// How old a snapshot may be before the page stops presenting it as live. While
+// a session is on, the refresh runs every minute, so anything past 20 minutes
+// is a stall; once it is over, the last print legitimately stands until the
+// next open. The previous 36-hour figure was never read anywhere, so a snapshot
+// frozen at the prior session's close rendered as the live market -- which is
+// how 3-Dec's breadth and constituents were shown during 4-Dec's session.
+const STALE_SNAPSHOT_OPEN_MAX_AGE_MS = 20 * 60 * 1000;
+const STALE_SNAPSHOT_CLOSED_MAX_AGE_MS = 18 * 60 * 60 * 1000;
 const DEFAULT_FETCH_TIMEOUT_MS = 12000;
 const LIVE_SNAPSHOT_FETCH_TIMEOUT_MS = 18000;
 const MARKET_OPEN_MINUTE_IST = 9 * 60;
@@ -155,15 +162,36 @@ const getSnapshotTimestamp = (payload) => (
   || ''
 );
 
-const getSnapshotAgeMs = (payload) => {
+// `now` is a parameter so the age and the session verdict in
+// getSnapshotStaleness() are always read off the same instant.
+const getSnapshotAgeMs = (payload, now = Date.now()) => {
   const date = parseTimestampValue(getSnapshotTimestamp(payload));
-  return date ? Math.max(0, Date.now() - date.getTime()) : Number.POSITIVE_INFINITY;
+  return date ? Math.max(0, now - date.getTime()) : Number.POSITIVE_INFINITY;
 };
 
 const pickFresherSnapshot = (left, right) => {
   if (!left) return right;
   if (!right) return left;
   return getSnapshotAgeMs(left) <= getSnapshotAgeMs(right) ? left : right;
+};
+
+// A snapshot is stale once it is older than the current session allows. Returns
+// the age and the limit so the caller can say how far behind it actually is.
+const getSnapshotStaleness = (payload, date = new Date()) => {
+  const ageMs = getSnapshotAgeMs(payload, date.getTime());
+  const limitMs = getMarketSessionState(date).session === 'open'
+    ? STALE_SNAPSHOT_OPEN_MAX_AGE_MS
+    : STALE_SNAPSHOT_CLOSED_MAX_AGE_MS;
+  return { ageMs, limitMs, isStale: ageMs > limitMs };
+};
+
+const formatAgeLabel = (ageMs) => {
+  if (!Number.isFinite(ageMs)) return 'unknown age';
+  const minutes = Math.floor(ageMs / 60000);
+  if (minutes < 60) return `${minutes} min old`;
+  const hours = Math.floor(minutes / 60);
+  if (hours < 24) return `${hours}h ${minutes % 60}m old`;
+  return `${Math.floor(hours / 24)}d ${hours % 24}h old`;
 };
 
 const getIstClock = (date = new Date()) => {
@@ -295,17 +323,39 @@ const isRealtimeRefreshWindow = (date = new Date()) => getMarketSessionState(dat
 const fetchAiAnalysis = async () => loadJsonData('data/ai-analysis.json');
 const fetchLegacyNewsRailSnapshot = async () => loadJsonData('data/news-feed.json');
 const fetchMarketActivityHistory = async () => loadTextData('data/market-activity-history.csv');
-const fetchLiveSnapshotCache = async ({ preferLive = false } = {}) => {
-  if (LIVE_SNAPSHOT_PUBLIC_URL) {
-    try {
-      return await loadJson(LIVE_SNAPSHOT_PUBLIC_URL, { cache: 'default' }, LIVE_SNAPSHOT_FETCH_TIMEOUT_MS);
-    } catch (error) {
-      console.warn('Public live snapshot load failed, falling back to local snapshot.', error);
-    }
-  }
+const hasContributorRows = (payload) => (
+  Array.isArray(payload?.contributors?.data) && payload.contributors.data.length > 1
+);
 
-  const staticSnapshot = await loadLocalJsonData('data/live-snapshot.json');
-  return staticSnapshot;
+// Two writers, two copies: the edge function owns the Supabase object, the
+// GitHub Actions job commits data/live-snapshot.json. Either can stall while
+// the other keeps running, so take the fresher of the two rather than whichever
+// responds -- the old code returned Supabase's copy whenever the fetch merely
+// succeeded, and on 4-Dec that meant serving 3-Dec's close all session.
+// A copy without constituent rows loses to one that has them even if it is
+// newer, since a row-less snapshot blanks the contributors table outright.
+const fetchLiveSnapshotCache = async ({ preferLive = false } = {}) => {
+  const [remote, local] = await Promise.all([
+    LIVE_SNAPSHOT_PUBLIC_URL
+      ? loadJson(LIVE_SNAPSHOT_PUBLIC_URL, { cache: 'default' }, LIVE_SNAPSHOT_FETCH_TIMEOUT_MS)
+        .catch((error) => {
+          console.warn('Public live snapshot load failed, falling back to local snapshot.', error);
+          return null;
+        })
+      : Promise.resolve(null),
+    loadLocalJsonData('data/live-snapshot.json').catch((error) => {
+      console.warn('Local live snapshot load failed.', error);
+      return null;
+    }),
+  ]);
+
+  if (!remote) return local;
+  if (!local) return remote;
+
+  const remoteHasRows = hasContributorRows(remote);
+  const localHasRows = hasContributorRows(local);
+  if (remoteHasRows !== localHasRows) return remoteHasRows ? remote : local;
+  return pickFresherSnapshot(remote, local);
 };
 const fetchHolidaySnapshot = async () => loadJsonData('data/nse-holidays.json');
 
@@ -652,7 +702,15 @@ const renderLiveSections = (snapshot) => {
     ? `${formatNumber(indexSummary.low)} - ${formatNumber(indexSummary.high)}`
     : '-';
 
-  setText('generatedAt', formatDateTime(snapshot.fetchedAt));
+  // Never present a stalled snapshot as a live refresh: name the time the data
+  // actually comes from and how far behind it is.
+  const staleness = getSnapshotStaleness({ fetchedAt: snapshot.sourceFetchedAt });
+  const generatedLabel = formatDateTime(snapshot.fetchedAt);
+  setText('generatedAt', staleness.isStale
+    ? `${generatedLabel} - stale, ${formatAgeLabel(staleness.ageMs)}`
+    : generatedLabel);
+  const generatedNode = document.getElementById('generatedAt');
+  if (generatedNode) generatedNode.classList.toggle('negative', staleness.isStale);
   setText('heroSpot', formatNumber(indexSummary.last));
   setText('heroExpiry', indexSummary.marketStatusLabel);
   setText('heroTopContributor', `${signedChangeValue}%`);
@@ -915,6 +973,9 @@ const normalizeLiveSnapshot = (payload) => {
 
   return {
     fetchedAt: payload.fetchedAt || new Date().toISOString(),
+    // The source's own stamp, never defaulted -- the line above falls back to
+    // the clock, which would make an undated snapshot look brand new.
+    sourceFetchedAt: payload.fetchedAt || '',
     contributors,
     fiiDii,
     openInterest,

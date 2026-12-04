@@ -1,4 +1,12 @@
-const NSE_ORIGIN = 'https://www.nseindia.com';
+// NSE migrated www.nseindia.com -> www.nseindia.in in Dec 2026. Keep this in
+// step with NSE_ORIGIN in supabase/functions/_shared/nse_snapshot.ts.
+const NSE_ORIGIN = 'https://www.nseindia.in';
+
+// Replaces /api/equity-stockIndices?index=NIFTY%2050, which is a 404 on the new
+// host. Rows carry the same fields; the wrapper nests them one level deeper and
+// renames breadth to aduCount.
+const NSE_CONSTITUENTS_URL =
+  `${NSE_ORIGIN}/api/NextApi/apiClient/marketWatchApi?functionName=getIndicesData&symbol=NIFTY%2050`;
 
 const NSE_BASE_HEADERS = {
   Accept: 'application/json',
@@ -62,25 +70,61 @@ async function fetchNseJsonWithFallback(url) {
   }
 }
 
-export async function fetchNseSnapshot() {
-  const [contributors, fiiDii, expiryInfo] = await Promise.all([
-    fetchNseJsonWithFallback(`${NSE_ORIGIN}/api/equity-stockIndices?index=NIFTY%2050`),
-    fetchNseJsonWithFallback(`${NSE_ORIGIN}/api/fiidiiTradeReact`),
-    fetchNseJsonWithFallback(`${NSE_ORIGIN}/api/option-chain-contract-info?symbol=NIFTY`),
-  ]);
+// Flatten the market-watch response into the shape app.js reads: the NIFTY 50
+// summary row stays in `data` alongside the constituents (app.js picks it out by
+// symbol), and breadth moves to `advance`. `metadata` is deliberately omitted --
+// app.js synthesises it with buildIndexMetadataFallback() from the summary row.
+function normalizeConstituents(raw) {
+  const inner = raw?.data ?? {};
+  const rows = Array.isArray(inner.data) ? inner.data : [];
+  if (rows.length === 0) {
+    throw new Error('NSE returned no NIFTY 50 constituent rows.');
+  }
+  const adu = inner.aduCount ?? {};
+  const breadth = (value) => (value === undefined || value === null ? '' : String(value));
+  return {
+    name: 'NIFTY 50',
+    timestamp: typeof inner.timestamp === 'string' ? inner.timestamp : '',
+    data: rows,
+    advance: {
+      advances: breadth(adu.advances),
+      declines: breadth(adu.declines),
+      unchanged: breadth(adu.unchange),
+    },
+    ...(inner.marketStatus ? { marketStatus: inner.marketStatus } : {}),
+  };
+}
 
-  const expiryDates = Array.isArray(expiryInfo?.expiryDates) ? expiryInfo.expiryDates : [];
+export async function fetchExpiryDates(symbol = 'NIFTY') {
+  const info = await fetchNseJsonWithFallback(
+    `${NSE_ORIGIN}/api/option-chain-contract-info?symbol=${encodeURIComponent(symbol)}`,
+  );
+  const expiryDates = Array.isArray(info?.expiryDates) ? info.expiryDates : [];
   if (expiryDates.length === 0) {
     throw new Error('No option-chain expiry dates returned by NSE.');
   }
+  return expiryDates;
+}
 
-  const optionChain = await fetchNseJsonWithFallback(
-    `${NSE_ORIGIN}/api/option-chain-v3?type=Indices&symbol=NIFTY&expiry=${encodeURIComponent(expiryDates[0])}`,
+export async function fetchOptionChain(expiry, symbol = 'NIFTY') {
+  return await fetchNseJsonWithFallback(
+    `${NSE_ORIGIN}/api/option-chain-v3?type=Indices&symbol=${encodeURIComponent(symbol)}`
+      + `&expiry=${encodeURIComponent(expiry)}`,
   );
+}
+
+export async function fetchNseSnapshot() {
+  const [constituentsRaw, fiiDii, expiryDates] = await Promise.all([
+    fetchNseJsonWithFallback(NSE_CONSTITUENTS_URL),
+    fetchNseJsonWithFallback(`${NSE_ORIGIN}/api/fiidiiTradeReact`),
+    fetchExpiryDates('NIFTY'),
+  ]);
+
+  const optionChain = await fetchOptionChain(expiryDates[0], 'NIFTY');
 
   return {
     fetchedAt: new Date().toISOString(),
-    contributors,
+    contributors: normalizeConstituents(constituentsRaw),
     fiiDii,
     optionChain,
   };
