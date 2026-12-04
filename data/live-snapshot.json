@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T22:04:32.162721+05:30",
+  "fetchedAt": "2026-12-04T09:01:07.340777+05:30",
   "contributors": null,
   "fiiDii": null,
   "optionChain": null,
@@ -108,358 +108,271 @@
     }
   ],
   "marketTape": {
-    "updatedAt": "2026-12-03T16:30:04.259Z",
+    "updatedAt": "2026-12-04T03:30:03.537Z",
     "items": [
       {
-        "label": "Dow 30 (Open)",
-        "last": 51083.9,
-        "changePercent": -0.34,
+        "label": "Dow 30 (Close)",
+        "last": 51156.9,
+        "changePercent": -0.2,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "S&P 500 (Open)",
-        "last": 7401.27,
-        "changePercent": 0,
+        "label": "S&P 500 (Close)",
+        "last": 7405.98,
+        "changePercent": 0.06,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "Nasdaq Composite (Open)",
-        "last": 24787.9,
-        "changePercent": 0.4,
+        "label": "Nasdaq Composite (Close)",
+        "last": 24773,
+        "changePercent": 0.34,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "FTSE 100 (Open)",
-        "last": 10923,
-        "changePercent": -0.01,
+        "label": "FTSE 100 (Close)",
+        "last": 10926.5,
+        "changePercent": 0.02,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "DAX (Open)",
-        "last": 25818.8,
-        "changePercent": 0.07,
+        "label": "DAX (Close)",
+        "last": 25812.7,
+        "changePercent": 0.04,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Nikkei 225 (Close)",
-        "last": 61609.9,
-        "changePercent": 1.61,
+        "last": 61257.4,
+        "changePercent": -0.57,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "Shanghai Composite (Close)",
-        "last": 3664.02,
-        "changePercent": -0.1,
+        "label": "Shanghai Composite (Open)",
+        "last": 3633.72,
+        "changePercent": -0.83,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Dow 30 Futures (Open)",
-        "last": 51110,
+        "last": 51018,
         "changePercent": -0.43,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "S&P 500 Futures (Open)",
-        "last": 7402.5,
-        "changePercent": -0.17,
+        "last": 7345.5,
+        "changePercent": -0.94,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Nasdaq 100 Futures (Open)",
-        "last": 27649.8,
-        "changePercent": 0.86,
+        "last": 27162,
+        "changePercent": -1.79,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "FTSE 100 Futures (Open)",
-        "last": 10946,
-        "changePercent": -0.09,
+        "last": 10965.5,
+        "changePercent": 0.02,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "DAX Futures (Open)",
-        "last": 25858,
-        "changePercent": 0.02,
+        "last": 25871.5,
+        "changePercent": 0.06,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "US Dollar Index (Open)",
-        "last": 105.028,
-        "changePercent": 0.18,
+        "last": 105.049,
+        "changePercent": 0.01,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "S&P 500 VIX (Open)",
-        "last": 18.73,
-        "changePercent": 1.9,
+        "label": "S&P 500 VIX (Close)",
+        "last": 18.46,
+        "changePercent": 0.44,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Gold (Open)",
-        "last": 3782.9,
-        "changePercent": 2.81,
+        "last": 3718.7,
+        "changePercent": -1.38,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Silver (Open)",
-        "last": 46.675,
-        "changePercent": 4.36,
+        "last": 44.73,
+        "changePercent": -3.56,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Copper (Open)",
-        "last": 5.6825,
-        "changePercent": 0.21,
+        "last": 5.594,
+        "changePercent": -1.78,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Crude Oil (Open)",
-        "last": 85.56,
-        "changePercent": -1.64,
+        "last": 83.74,
+        "changePercent": -0.73,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Brent Oil (Open)",
-        "last": 93.86,
-        "changePercent": -1.54,
+        "last": 92.26,
+        "changePercent": -0.73,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Natural Gas (Open)",
-        "last": 3.599,
-        "changePercent": 1.32,
+        "last": 3.695,
+        "changePercent": 0.98,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "EUR/USD (Open)",
-        "last": 1.0819,
-        "changePercent": -0.17,
+        "last": 1.0815,
+        "changePercent": -0.02,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "USD/JPY (Open)",
-        "last": 160.87,
-        "changePercent": 0.03,
+        "last": 160.76,
+        "changePercent": -0.07,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "GBP/USD (Open)",
-        "last": 1.2969,
-        "changePercent": -0.32,
+        "last": 1.2962,
+        "changePercent": -0.05,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "USD/CHF (Open)",
-        "last": 0.8516,
-        "changePercent": 0.31,
+        "last": 0.8514,
+        "changePercent": -0.08,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "USD/CAD (Open)",
-        "last": 1.426,
-        "changePercent": 0.2,
+        "last": 1.4263,
+        "changePercent": -0.01,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "AUD/USD (Open)",
-        "last": 0.6623,
-        "changePercent": -0.27,
+        "last": 0.6608,
+        "changePercent": -0.23,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
-        "label": "USD/CNY (Close)",
-        "last": 6.66,
-        "changePercent": -0.01,
+        "label": "USD/CNY (Open)",
+        "last": 6.6632,
+        "changePercent": 0.05,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "USD/INR (Close)",
         "last": 92.867,
-        "changePercent": -0.12,
+        "changePercent": 0,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-03T16:30:03.495Z"
+        "updatedAt": "2026-12-04T03:30:02.553Z"
       },
       {
         "label": "Bitcoin BTC.CM= (Open)",
-        "last": 54330.6,
-        "changePercent": -8.91,
+        "last": 52455.86,
+        "changePercent": -12.05,
         "source": "CNBC / Commodities",
-        "updatedAt": "2026-12-03T16:30:04.259Z"
+        "updatedAt": "2026-12-04T03:30:03.345Z"
       },
       {
-        "label": "Infosys INFY (Open)",
-        "last": 12.71,
-        "changePercent": -1.13,
-        "extendedChangePercent": -2.33,
+        "label": "Infosys INFY (Close)",
+        "last": 12.84,
+        "changePercent": -0.08,
+        "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-03T16:30:03.863Z"
+        "updatedAt": "2026-12-04T03:30:03.537Z"
       },
       {
-        "label": "Wipro WIT (Open)",
-        "last": 2.16,
-        "changePercent": -1.6,
-        "extendedChangePercent": 1.39,
+        "label": "Wipro WIT (Close)",
+        "last": 2.17,
+        "changePercent": -0.91,
+        "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-03T16:30:03.863Z"
+        "updatedAt": "2026-12-04T03:30:03.537Z"
       },
       {
-        "label": "HDFC Bank HDB (Open)",
-        "last": 28.09,
-        "changePercent": -1.39,
+        "label": "HDFC Bank HDB (Close)",
+        "last": 27.97,
+        "changePercent": -1.79,
+        "extendedChangePercent": -0.21,
+        "source": "CNBC / ADR",
+        "updatedAt": "2026-12-04T03:30:03.537Z"
+      },
+      {
+        "label": "ICICI Bank IBN (Close)",
+        "last": 36.66,
+        "changePercent": -1.82,
+        "extendedChangePercent": 0,
+        "source": "CNBC / ADR",
+        "updatedAt": "2026-12-04T03:30:03.537Z"
+      },
+      {
+        "label": "Dr Reddy's RDY (Close)",
+        "last": 15.29,
+        "changePercent": 2.34,
         "extendedChangePercent": -0.46,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-03T16:30:03.863Z"
+        "updatedAt": "2026-12-04T03:30:03.537Z"
       },
       {
-        "label": "ICICI Bank IBN (Open)",
-        "last": 36.76,
-        "changePercent": -1.55,
-        "extendedChangePercent": -1.37,
+        "label": "MakeMyTrip MMYT (Close)",
+        "last": 52.19,
+        "changePercent": -1.97,
+        "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-03T16:30:03.863Z"
-      },
-      {
-        "label": "Dr Reddy's RDY (Open)",
-        "last": 15.28,
-        "changePercent": 2.24,
-        "extendedChangePercent": 1.07,
-        "source": "CNBC / ADR",
-        "updatedAt": "2026-12-03T16:30:03.863Z"
-      },
-      {
-        "label": "MakeMyTrip MMYT (Open)",
-        "last": 51.87,
-        "changePercent": -2.58,
-        "extendedChangePercent": 2.65,
-        "source": "CNBC / ADR",
-        "updatedAt": "2026-12-03T16:30:03.863Z"
+        "updatedAt": "2026-12-04T03:30:03.537Z"
       }
     ]
   },
   "newsFeed": {
-    "updatedAt": "2026-12-03T16:30:03.335Z",
-    "updatedAtLabel": "03 Dec 2026, 10:00:03\u202fpm IST",
-    "items": [
-      {
-        "source": "Livemint",
-        "title": "Meta shares fall over 3% as EU escalates probe into Facebook, Instagram AI scams; could a hefty fine follow? - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdG1Zd0tKVmNyYU92Ql9oRXJiUzVOWmxDU0NkNDdhbHdRWjdmeWxnelNmTG1Kd05vQmtyMXJfTFdzZ0d0TVpKd19HWGtaWllweG9IcUluMXZPY0x1ajNHNkJOem5OU2p5UWJmVW8zSzQ4V0Z3Nk41R2hUSllaRjZqYllHbHcxNkhCY0oxYm1HdWRXMTVYVEFIc3F4RlZQV3cyOU16aFA0TkV0eFEyUTZFTlcwWVhRcDJoU0R5azhEdlBYbjlPVVp0S2tiQVdxR3VmUkNoYkoya3pLbllpRDRrSXllYVI3Z2JvZEx2UlpvTEt3aWJSNEo4RzdRaEJUdWFmWlFCQdIBigJBVV95cUxONmZEZEVUQUIyakl3Ylc0OWtWZmRYYVl5MnNndnBia1VabGc4RDhMal9wYi1tUjFuSlBrZnNFWFVfUDZocF9zZG1NeVlKOTg5eHVZemY2cmtaOXA1UklrUjZwX1czdzRPWndxSGRuYmlhMzg2UDVMV0tQT2xvT3BlRnZSdnZBZV94YUd0N21PLXdUZU5VVEpZclhSaUp2cmJkMkctRGxjNGRSUmxfUTRMSkk0Q0VIWV9BbGxPVm53S24wYm53M2JfSmEyblVWU2E2ZUd4NWRuZ292cDdZdDFSa2lYemhOeTNCaC0wYlE3MVEwSklEMlhudEI4eWU5M0hMVmlxVkFzV2k4UQ?oc=5",
-        "publishedAt": "2026-12-03T16:19:34.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:49:34\u202fpm IST"
-      },
-      {
-        "source": "Barron's",
-        "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In. - Barron's",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IVW4wUnl0eDVuZnMwSDF4ZU5rX3IweGdySF95SjViTEZnTFAtaTc3NkZHeUhSVDZTUk1saTV0WDJlUW9waC1LMHlmV1E4R29tRVlXbE1YcUFpd05UTWN5OFY1MVNPUDJMMFFiYlVaZTFkZ1daZDlkb1N3?oc=5",
-        "publishedAt": "2026-12-03T16:15:00.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:45:00\u202fpm IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Chucky-like AI toys raise child safety fears: Why Amazon is removing most chatbot-powered toys from its website? - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeGd2T2ROZXBtWEpTaU4tWGVnQzFUMlpzbWdoMXpYQVd6cHFlbHZHVWR4VnNxY1dEclJEREdKY3FNSGh5cVJnWWJQSWNCQTUzTjh4clBqdkhpeEU1VTZYQ1ZiWlcyQ2xaVVVHN2c4cmFMSnZwb2tVeUhCcFQzdFBmaTJZbnAwQ2VzWkxCSnR5RjlpXzZnQmFQS3pHUThfSERqbzNJVEE3RFFWWWdWSHZ2Yy1fMy1Ta1UxOWxYY1pCRXNtUWRtbF9abkFJSER5cDBqVXdRelBmdXIxQkctZ1pPX1JOMWthOHFOV1hBVWJubUFMNmhJSHRqYdIB_gFBVV95cUxNUzR0VXozeUlndUloa2hZNjJrcW82dUZGSW5WYVFBa2N0RW1EMUNvQUxfRlM1MWFSNmhQakw1dzVaRk5VbEluLWViUENCckEwWkt2bF93VFpnekRlT3pGTGIxNEltMExsMHNuTFB0UVU1dG15a29PODBBdzhCb0tDV29sbXE3My14SmtjQjhQWlY0VGgzdWhXYThGQTVzWnZ1N3BvemxGWWt0LTJjSUMzUUVwcHRHeUtUMnRjZHNONkdHV254RHk4cE9GclBwWWJFam11UnI5M1pMSEdpNmZJU0RaTEdudUtWa0F6VHRTZUZiNTMyUF85SURKTDNmQQ?oc=5",
-        "publishedAt": "2026-12-03T16:13:44.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:43:44\u202fpm IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUTlQMWI2MUNBSHFwSGU1eDFxc1N2aVJDZWtEZ1hwRDdWS2dPdW5EQVFIQmNOQldGNUl0bDRBRUhYVGFPRXNIZmlxZGdpTmRvNzMyamx4U21VQTR4UDRXUHMwYy1iekc4Y3hJUW9DMHBEYXczUFRLYlBDQ0I3UWtoWHpEQ3VFd042S2RWYjN2Nl9ISXMtWFY0VkdyQ2xUc0xlZGRkTC1XbU9uRVZMNEJFdmdyRElrc3lQWFo5TFVaQ3Vma3hSR2RlWi1wLS1NVU44YzZIdTVKbVpTUXA2NlJlWk5NQTFGbjIwWnYw0gHwAUFVX3lxTE1KUkZLWFRCVnduVmVkMmhPSTRsUTF5cy1Ib3pfMW9qaGdQTWRmVEJ3d3BxbWYyT185TEVQNS1CbDllQVc0NlZONWdCM3dkc01kcjJKbHFRRFY0SUJNbEgwQXZFOXVvamRiVkxVYzNVWWJYVER3QkttUFlxUkpzcVg3NlJuOV9SRVRCY0xPREFRVEFGMDNVZFNKV3l3RjZkZWw1Qmg2NGV1bFZNX2J4UXBxWUplNUw0eU5KTThHV1JnaU1pZURxX2dkUExKZHN5dHh1dVBfWlRsOTdMN1d2ZzNTcXNzTmRiS1ZwZTRPQkpHSg?oc=5",
-        "publishedAt": "2026-12-03T16:06:45.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:36:45\u202fpm IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Gold loan borrowers: Why are banks auctioning pledged jewellery after gold prices fall, and what can you do to avoid it? - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZ3VNZkt6Tmw0YjRqYlpRU1dyZl9WTDNXek82ZEk5UGRrclA3UUpjcUdrdE5oVi1PbzVhWDZUQ1dzM3ptdWt5UVNYMkQ3R0NvVVFjdVEzLWdyWS10aE1DdlFXSmhSSzB2T0luU3JERDkyNUtES2IwTmN3NnF5MUhVMWNiREVXR292OVpkRENhVXdfZnE0TFAxU0xVcTE3R25IRlFSb2NKR01qTkVXbnZWSHJUdGRPNzhueUNUTHhRdlFtVWdVYkZkZVRBaGktZFlELVF5bnNQQmFxMFZUeWZGejZGdGhTT1RfRmVSbzZ6U2tWMWlWSzFqLVBSWnFSRnh5OVlfSWFqYlUzTjE2eFRVOWtQTdIBmAJBVV95cUxQVHBpcUxvakVhZnFodGlxUUFsLUk0dXdGeFYydnJ1cGgyUk5QR0hhV1BLWXRPTUFYVFl5SENOYXdoTFBFdEh3YjFXR2R5SmhVeEpFZF9tck9HSW9LNUtaZUF2VjBUcFZ6dW9ITXViVG54VlB5WDJCZTZ4YWJ4RWxnS0o1dVJLeDZvU01RZS05czJ6OVMyWGdrdU5EeGlFVUtrazBwNE9VOS10T2szSk83YzBLdDRia1RtVm5Fclp6RGlWNUVmeUVsdmF6TmpGZE5wYVk3eVNpRC14VDRJQ25MeFpmV3g0cUoyRjdKMm92QnV6RkJia3VKOFV2ajZJbmhkWjNQZWFsSWdXdDZFaWpCRkxmd1hpcHBB?oc=5",
-        "publishedAt": "2026-12-03T16:06:02.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:36:02\u202fpm IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Gym goers, take note! Tukaram Mundhe-led FDA seizes \u20b9108 crore in supplements. Is Your protein powder safe? - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTmhDR0pYWDBJUWpqaV9saTRDZllsNXhpSWJuY3pRSndhNkdRdmIzcHFhWU5lV0h0T1QwN2V4cC1PN3VCSi1GclROdlJqOEctTUJKNmF0RTV3NlljQ1paemU5UlZTQkxOVjFvRDR3czEzcUFIZXcySkJ0SzlUUkQ2NktlQlhGQWZlN3M1TEw0SklVcXlUa2c0SmlnMXlEVi02SnhhTGVpZ21GWUpsUnkxSEFabDJTUS1qR2h2WEpja2Y0Mm1Mc3FRNmpFSzNyeHZna1NqNnBXMGZHTTJCY2N5S0o4MlBMcTc3NFhLNktSVDd0VWfSAfgBQVVfeXFMT3pJY0ZaSk83bVZ1Z2JNLVJGQW1Ma2xQR1RpUERTanRRUUo2UjFvMHhhanRRXzcyRzh2NlZlOFJ6NHJQcUl3bVlUNUxDd2FvOTMzTjN2X0NHTEczamFUWXM4RXVsb2NSTjBLMTZjM0JDRDdEa0dDek0tQkF4VFRETHhTYmYweXJ2R0N3cDdHbnp3Rkh6c01oMUVGSTBnNXpRbEZiLXFtMHN2eF9HWThBUExGOWJaYUZlVE04ZHR2VVB6TFFWd2xwTVZabVBzWWx6OFRXNzhxZXR0QmRLMlN3TGVoU3N3WTRnVTdwS1lLczIxNmpObDVmVEE?oc=5",
-        "publishedAt": "2026-12-03T15:56:40.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:26:40\u202fpm IST"
-      },
-      {
-        "source": "Business Standard",
-        "title": "Lower gold prices may push up credit costs, hurt gold loan firms' margins - Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZW5LTUhiTFJ4TDJWUi13LWdidFFJVjEwSDU1VEhYbmxOTjJHWEc1SDNtMmV5Wmt0RVZhTnBPWkhNd3piZDd2amZfM3B2cmNmcHotakhIeDRnS09qc0xQT3dFa2N2eTRJTm5SQm5BUlRxb1kwd2FfQ0tiLW1fZ0xlMGJLWnozUXZoYk5WaTNTUXoyZThPZUQ5RUwxM0Vwc2daLTN0emNuU0kyMFlxTnhwalo1dmVtOTZ3RFBzWnZuSUk4TE9NQnV5eTRjZVZ0dWFoV3NPZ9IB2gFBVV95cUxNS2JzaERkR1hKVGtFdUlWUXhzek01MU0zQzlRbGJOcS1ZZjBBY055MzluRDBnQ3RQU3Y5LUtLTUVFZmFrYXFtWWNsakdHcnhUeGJHYkhwd1VER1Q4Q3FUQjkyYnZzOFh3NjVkaklJWmEycUlsYnF5ektvRUFHbWYtRDFhZV9CMklpN1lfRmptZEpZWWxHM1BpQXEyZnFON2RLdDVqWnBLOVBERzRpSVh3cXFDRU1Vbkw2RThxSlhkVVhmVFplNnBXUnN5M3YyVExLQ2FGV2FzV2I5UQ?oc=5",
-        "publishedAt": "2026-12-03T15:43:39.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:13:39\u202fpm IST"
-      },
-      {
-        "source": "Upstox",
-        "title": "Why the Nifty\u2019s surge is not reflected in your portfolio - Upstox",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZ4WDRHbWdkWE53by1iLUdLd2Z0NFVmaGx1UHBKNlJqa3ZDRi1CRG14ajQ2VzNUdEJWQWZFcEZkaHk2RjJZdThRMkRqSllpYWtqV3k2dVNKYnFzd3VOSGNheXVZYVB2RTVTT2VoaC1qcDU2bzIwUVIwVGdrV1EyR3VkN0Vid0xvMW5ldWJHUmU3MU1heGQ1aEVKQV9FS1RKOG5NaUptaGtJb0Q0ZzhBejBNZDRxRnBoLV9vS1FoMFJJOTF2d1gw?oc=5",
-        "publishedAt": "2026-12-03T15:42:59.000Z",
-        "publishedAtLabel": "03 Dec 2026, 09:12:59\u202fpm IST"
-      },
-      {
-        "source": "Kotak Neo",
-        "title": "Gold Rate Today in India, 03 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-        "publishedAt": "2026-12-03T15:27:52.000Z",
-        "publishedAtLabel": "03 Dec 2026, 08:57:52\u202fpm IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details - Livemint",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZllHemR3VXhuS2M0ODZ5cW1jVFppZDgzNEpjc0pCUzZKQ0g0OUpkVGV5emZfZEtveGVlZG13bFM0aFNaNTZEQU96LTNvanBNeTdaUnhZdzdOTzNtUHdld242clh1cU9mdThnS0dKYzN2aU40ZFBsYTFFU0hXSU5hN1BDVmhCQmZaS2ZVU2puMTF3eGFMN05PRXVnR0tkUUhkOUgxdDZnVEljSERHS0dMTUpsN0ZlNHFfTzA2ZjFGd3ptSFlyY0ljVXI2ZjN4UWpzY09fLTRzekpJYzh3R21SVFZ1NTVqVDBpVFJqYTltMEx4ZWt4Q3pHRHZBU01wU1BDTUN2SldLT1EyNHNzWjViejNyckVYcm_SAZwCQVVfeXFMUHBxd1FrYUwyN1E5OW9CbnpCR1dtZWhMOHdid3JQYnZYRExqRnlCMTRJY0Z5V0hHN0JabUREVmlvQzZNdUNnQmdWR25XOVB5WDdjQTdnV3JWVTFxVWNRWlVKczVldnZZOTNZbkJLQXBqWTA0UnBsQndoTXVtUWVBazUtYkg0UFRKVlJLQlM5akF6S0VpV2RudkpISnpfMHhFYXQwVkRuTEd2SF9xVnkyTDlsYlFRMFlGYTJTd3E2ZnhCS1RyMVBuU21uT3RrTV90elVuYnFLbFZ1dW9BYV90bUlJLVc4cHRoLW5tZkhpbkl3VW5LUjFEOEVyLTdNNDlvY0t0R1d0UFRnQzdEZ0NUcmZNaTNvY0s5RzVEVFU?oc=5",
-        "publishedAt": "2026-12-03T15:27:01.000Z",
-        "publishedAtLabel": "03 Dec 2026, 08:57:01\u202fpm IST"
-      },
-      {
-        "source": "Upstox",
-        "title": "Indian institutions bought the crash; why are they selling now? Here\u2019s what is going on - Upstox",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbFVUakk5MXU5SUYxemtOc3dabmFudjNjbUhqR0JmU3E0c3llbnFoMHJ4cnlENDNUZndBNm4zOEVjVFFXNThWWEtkNjZOZHNEcktNMXpCeG5yRGRfNUo1QzBJeHhDV0xWcEhvTlpic3VfMUdrQ1p4eGFWdTY3RFc3QWFQaHljT1lHeTNYcVZoMFEycG5mcGtyd0NNd3FJYlNKd3Q5NThaTm5lMjA3Z0FBa1FqTlJlOG41U0NINlM1RlRyZnFQYlcwU3BsVUJ1Rl85cWhDVUdrNTRfN0FLWHc2Nnk3QjIzTW9HMWs0Z1h3?oc=5",
-        "publishedAt": "2026-12-03T15:24:58.000Z",
-        "publishedAtLabel": "03 Dec 2026, 08:54:58\u202fpm IST"
-      },
-      {
-        "source": "The Indian Awaaz",
-        "title": "Markets Extend Losing Run ahead of RBI Policy; IT, Banks Weigh on Benchmarks, Sensex closes 263.32 points - The Indian Awaaz",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2dPTFlqU2RXVTk3ZGNmRFJWT2c0Nk9RZ1RsT2EwRDFBZFhrNG4tUWVKNXBFZzl6RDdlRkhkX3dUWUd5M2g0ODJfVFhFTUtuY3F6ZThkTVZ4bXZDZzNURDN2cTUtcE9HVDRhMkxrYUpfQm1Falg3U1lQSGEzV3Zac05FM3lLVG9scjNBOXBQV2JzLU95cER3T3prOHBRaHVITVprWWZockZMRGRIYnJFNTRrLUl6bXBnenNXWHZEb3R5ekJ6MjVFdHl3?oc=5",
-        "publishedAt": "2026-12-03T15:22:50.000Z",
-        "publishedAtLabel": "03 Dec 2026, 08:52:50\u202fpm IST"
-      }
-    ],
-    "sourcesAvailable": [
-      "Livemint",
-      "Barron's",
-      "Business Standard",
-      "Upstox",
-      "Kotak Neo",
-      "The Indian Awaaz"
-    ],
-    "sourceErrors": []
+    "updatedAt": "2026-12-04T03:30:02.275Z",
+    "updatedAtLabel": "04 Dec 2026, 09:00:02\u202fam IST",
+    "items": [],
+    "sourcesAvailable": [],
+    "sourceErrors": [
+      "Request failed: 503 https://news.google.com/rss/search?q=india%20stock%20market%20OR%20nifty%20OR%20sensex%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "Request failed: 503 https://news.google.com/rss/search?q=site%3Alivemint.com%20nifty%20OR%20stock%20market%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "Request failed: 503 https://news.google.com/rss/search?q=site%3Abloomberg.com%20markets%20OR%20economy%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "Request failed: 503 https://news.google.com/rss/search?q=site%3Abusiness-standard.com%20nifty%20OR%20stock%20market%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en"
+    ]
   }
 }
