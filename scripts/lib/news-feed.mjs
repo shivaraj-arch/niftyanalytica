@@ -32,6 +32,47 @@ const RSS_QUERIES = [
   'site:bloomberg.com markets OR economy when:1d',
 ];
 
+// Google News names the publisher in each item's <source> tag and we carried
+// that through untouched -- but Google indexes Facebook Pages as publishers, so
+// on 2026-12-15 an anonymous futures tip sheet ("STOCK OF THE DAY / Buy Bharat
+// Forge Futures: SL 1890 Tgt 1930, 1950, 1975") ran in the rail bylined
+// "Facebook", and "Facebook" was then advertised in sourcesAvailable as though
+// the site had chosen it. A markets rail should carry named publishers only, so
+// this is the list and everything else is dropped.
+export const ALLOWED_SOURCES = [
+  'DD News',
+  'Rediff MoneyWiz',
+  'Livemint',
+  'Upstox',
+  'Business Standard',
+  'Investing.com India',
+  'News18',
+  'Bloomberg',
+];
+
+function normalizeSourceName(value) {
+  return String(value || '').trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+const ALLOWED_SOURCE_KEYS = ALLOWED_SOURCES.map(normalizeSourceName);
+// Google labels one publisher more than one way between refreshes -- the domain
+// form on one item, the masthead on the next. These resolve to entries above;
+// they are the same outlets, not additions to the list. Without this,
+// "Bloomberg.com" was dropped while "Bloomberg" went through.
+const SOURCE_ALIASES = new Map([
+  ['bloomberg.com', 'bloomberg'],
+]);
+
+// Google labels the same publisher's desks separately -- "Bloomberg" on one
+// item, "Bloomberg Economics" on the next -- so an allowed name also matches its
+// sub-desks. The match is on a word boundary, never a bare prefix, so a
+// different publisher whose name merely starts the same cannot slip through.
+export function isAllowedSource(source) {
+  const raw = normalizeSourceName(source);
+  const key = SOURCE_ALIASES.get(raw) || raw;
+  return ALLOWED_SOURCE_KEYS.some((allowed) => key === allowed || key.startsWith(`${allowed} `));
+}
+
 function buildGoogleNewsRssUrl(query) {
   return `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=en-IN&gl=IN&ceid=IN:en`;
 }
@@ -259,6 +300,7 @@ async function buildHeadlines() {
   const now = Date.now();
   const sourceErrors = [];
   const seen = new Set();
+  const rejectedSources = new Set();
   const collected = [];
 
   await Promise.all(RSS_QUERIES.map(async (query) => {
@@ -266,7 +308,16 @@ async function buildHeadlines() {
     try {
       const xml = await fetchText(feedUrl);
       for (const item of parseRssItems(xml)) {
-        if (!item.key || seen.has(item.key)) {
+        if (!item.key) {
+          continue;
+        }
+        // Ahead of the dedupe below on purpose: a rejected item must not claim
+        // the key and lock an allowed publisher's copy of the same story out.
+        if (!isAllowedSource(item.source)) {
+          rejectedSources.add(item.source);
+          continue;
+        }
+        if (seen.has(item.key)) {
           continue;
         }
         if ((now - item.publishedAt.getTime()) > MAX_HEADLINE_AGE_MS) {
@@ -291,10 +342,20 @@ async function buildHeadlines() {
       publishedAtLabel: formatIstDateLabel(item.publishedAt),
     }));
 
+  const sourcesRejected = [...rejectedSources].filter(Boolean).sort();
+  // Google renames publishers from time to time, and a rename would otherwise
+  // empty the rail in silence. Report it instead of shipping nothing.
+  if (items.length === 0 && sourcesRejected.length > 0) {
+    sourceErrors.push(
+      `Every headline was dropped by the publisher allowlist (saw: ${sourcesRejected.join(', ')}).`,
+    );
+  }
+
   return {
     items,
     sourceErrors,
     sourcesAvailable: [...new Set(items.map((item) => item.source))],
+    sourcesRejected,
   };
 }
 
@@ -382,6 +443,7 @@ export async function buildNewsBundle() {
       updatedAtLabel: formatIstDateLabel(now),
       items: headlinePayload.items,
       sourcesAvailable: headlinePayload.sourcesAvailable,
+      sourcesRejected: headlinePayload.sourcesRejected,
       sourceErrors: headlinePayload.sourceErrors,
     },
   };
