@@ -2,6 +2,13 @@ import fs from "node:fs/promises";
 import https from "node:https";
 import path from "node:path";
 
+import {
+  ARCHIVE_ABSENT_EXIT_CODE,
+  ArchiveAbsentError,
+  fetchWithRetries,
+  sortRowsByArchiveDate,
+} from "./lib/market-activity.mjs";
+
 const HISTORY_FILE = path.resolve("data/market-activity-history.csv");
 const LIVE_SNAPSHOT_FILE = path.resolve("data/live-snapshot.json");
 const IST_TIME_ZONE = "Asia/Kolkata";
@@ -59,7 +66,10 @@ function fetchText(url) {
       },
     }, (response) => {
       if (response.statusCode !== 200) {
-        reject(new Error(`Request failed: ${response.statusCode} ${url}`));
+        const message = `Request failed: ${response.statusCode} ${url}`;
+        reject(response.statusCode === 404
+          ? new ArchiveAbsentError(message)
+          : new Error(message));
         response.resume();
         return;
       }
@@ -209,7 +219,7 @@ async function main() {
   const archiveFile = `MA${archiveDate}.csv`;
   const archiveUrl = `https://nsearchives.nseindia.com/archives/equities/mkt/${archiveFile}`;
 
-  const { body, lastModified } = await fetchText(archiveUrl);
+  const { body, lastModified } = await fetchWithRetries(() => fetchText(archiveUrl));
   const parsed = parseArchiveCsv(body, archiveFile, lastModified);
   const snapshotMetrics = await loadLiveSnapshotMetrics();
   parsed.ffmcCrores = snapshotMetrics.ffmcCrores;
@@ -288,7 +298,11 @@ async function main() {
   }
 
   const rowValue = buildRow(parsed);
-  const nextRows = [header, ...keptRows, rowValue];
+  const dataRowsOut = sortRowsByArchiveDate(
+    [...keptRows, rowValue],
+    (line) => csvFields(line)[DATE_COLUMN],
+  );
+  const nextRows = [header, ...dataRowsOut];
 
   await fs.mkdir(path.dirname(HISTORY_FILE), { recursive: true });
   await fs.writeFile(HISTORY_FILE, `${nextRows.join("\n")}\n`, "utf8");
@@ -297,5 +311,9 @@ async function main() {
 
 main().catch((error) => {
   console.error(error instanceof Error ? error.message : String(error));
+  if (error instanceof ArchiveAbsentError) {
+    console.error("NSE has not published this archive yet.");
+    process.exit(ARCHIVE_ABSENT_EXIT_CODE);
+  }
   process.exit(1);
 });

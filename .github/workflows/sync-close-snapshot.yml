@@ -131,7 +131,33 @@ jobs:
 
       - name: Sync daily market activity archive
         if: ${{ env.SKIP_SYNC != 'true' }}
-        run: node scripts/update-market-activity-history.mjs
+        run: |
+          # Two ways this fetch fails, and they need opposite handling. NSE
+          # answers 404 until it publishes the session's archive around 16:36
+          # IST, and GitHub's own cron has fired this job as late as 07:05 UTC
+          # -- 12:35 IST, hours before the close -- so an early run has nothing
+          # to sync and must not report a failure, nor let the steps below
+          # record a mid-session snapshot as the day's close. It answers 403
+          # when its edge refuses a runner for an archive that exists, which it
+          # did on 14 and 15 Dec; the script retries that, and if it still
+          # loses, the index data this run already fetched is committed anyway
+          # and the run fails at the end rather than here.
+          status=0
+          node scripts/update-market-activity-history.mjs || status=$?
+          if [ "$status" -eq 0 ]; then
+            exit 0
+          fi
+          if [ "$status" -eq 78 ]; then
+            if [ -n "${TARGET_DATE}" ]; then
+              echo "::error::NSE has no MA${NSE_ARCHIVE_DATE}.csv for the requested date ${NSE_TARGET_DATE}."
+              exit 1
+            fi
+            echo "::notice::NSE has not published MA${NSE_ARCHIVE_DATE}.csv yet; skipping tonight's sync so the next run records the close."
+            echo "SKIP_SYNC=true" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          echo "::warning::Market activity archive sync failed (exit ${status}); committing the rest of tonight's data, then failing this run."
+          echo "ARCHIVE_SYNC_FAILED=true" >> "$GITHUB_ENV"
 
       - name: Cache daily index summary
         if: ${{ env.SKIP_SYNC != 'true' }}
@@ -158,3 +184,9 @@ jobs:
             git commit -m "Sync nightly market data"
           fi
           git push
+
+      - name: Report the missed archive
+        if: ${{ env.ARCHIVE_SYNC_FAILED == 'true' }}
+        run: |
+          echo "::error::nsearchives refused MA${NSE_ARCHIVE_DATE}.csv after every retry. Tonight's snapshot and index data were committed without the market-activity row; re-run this workflow with target_date=${NSE_TARGET_DATE} to backfill it."
+          exit 1
