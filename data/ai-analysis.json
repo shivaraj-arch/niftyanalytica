@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:03:48.274873+05:30",
+  "generatedAt": "2026-12-22T15:02:29.466874+05:30",
   "agent": "AggregatorAgent",
   "pipeline": [
     "nifty_analysis_agent",
@@ -7,13 +7,13 @@
     "AggregatorAgent"
   ],
   "marketSession": {
-    "phase": "pre-open",
+    "phase": "open",
     "holiday": null,
-    "clock": "9:01 AM",
+    "clock": "3:01 PM",
     "date": "Tuesday, 22 December 2026",
     "opens": "9:15 AM",
     "closes": "3:30 PM",
-    "minutes_to_close": 388
+    "minutes_to_close": 28
   },
   "model": "gemini-robotics-er-2-preview",
   "requestedModel": "gemini-robotics-er-2-preview",
@@ -21,234 +21,227 @@
     "gemini-robotics-er-2-preview"
   ],
   "status": "ok",
-  "summary": "Nifty Analysis Agent\n\n### Pre-Market Analysis & Tuesday Open Outlook\n**Session Status:** Tuesdays's cash session is set to open at 9:15 AM IST. The index levels and stock details below reflect the closing data from Monday, December 21, 2026.\n\n---\n\n### Previous Session Summary (Monday, December 21, 2026)\nThe benchmark **Nifty 50** faced moderate profit-booking and broad-based selling to end Monday\u2019s session at **25,396.05**, registering a loss of **166.50 points (-0.65%)**. \n* **Market Breadth:** Strongly favored the bears with only **12 advances** against **38 declines**.\n* **Key Drags:** State-run entities and pharma stocks faced a rough ride. Major losers included **Adani Enterprises** (-5.03%), **Dr. Reddy's** (-4.24%), **Cipla** (-4.02%), and **State Bank of India** (-2.61%). \n* **Pillars of Support:** Selective recovery in IT and consumption stocks capped further downsides. Top gainers included **Titan Company** (+1.70%), **Bharat Electronics** (+1.66%), **Infosys** (+1.47%), and **Trent** (+1.22%).\n\n---\n\n### Top Financial Headlines & News Triggering Domestic Cues\n* **GIFT Nifty Signals Recovery:** GIFT Nifty trades with a positive bias, pointing to a potential rebound at Tuesday's opening. Options writers are closely tracking the **25,500** strike zone today.\n* **PSU Banking Turbulence:** Public sector banks saw sharp correction yesterday following intense political focus on raising foreign investment limits in state-owned banks, coupled with a cybersecurity incident reported at Bank of Maharashtra. Traders will watch for selective value-buying today.\n* **Corporate Updates:**\n  * **Lupin:** In focus after securing US FDA approval for its Abbreviated New Drug Application (ANDA) for Vortioxetine Tablets.\n  * **Vedanta Aluminium:** Holds its board meeting today to consider a proposed equity share buyback program.\n* **Primary Market Activity:** Institutional liquidity and retail participation remain busy, with four new IPOs open for subscription today: Supreet Chemicals, Krishna Buildspace, Sagar Defence Engineering, and Maharaja Polyfab.\n\n---\n\n### Global setup\n* US indices closed higher (S&P 500 +0.66%, Dow +0.45%) and Nikkei rose 0.08%, while Shanghai opened down 0.38%, suggesting a generally positive international backdrop for India's Tuesday open.\n* Risk-appetite gauges were mixed: Brent Oil eased to $90.44, Gold edged up to 3,639.10, Bitcoin fell 2.31% to 45,635.40, and the US Dollar Index held firm at 106.27.\n* Overnight ADRs diverged by sector: tech names rose (Infosys +1.00%, Wipro +0.95%), whereas banking names like HDFC Bank (-0.28%) and ICICI Bank (-0.49%) finished lower.\n\nNifty Flow Agent\n\n### **Indian Market Pre-Open Brief**  \n**Date & Time:** Tuesday, 22 December 2026, 9:01 AM IST  \n**Market Status:** The NSE cash market has not opened yet (scheduled for 9:15 AM IST). All Indian index and stock levels provided represent the closing levels of the previous session on Monday, 21 December 2026.\n\n---\n\n### **1. FII & DII Flow Data**\n*Source: NSE API (via fiidii_flow tool)*  \n*Trade Date: Monday, 21 December 2026 (Completed Session)*  \n\n| Category | Buy Value (\u20b9 Crores) | Sell Value (\u20b9 Crores) | Net Value (\u20b9 Crores) | Action |\n| :--- | :---: | :---: | :---: | :--- |\n| **DII** (Domestic Institutional Investors) | 21,493.93 | 13,839.29 | **+7,654.64** | **Net Buyers** |\n| **FII/FPI** (Foreign Portfolio Investors) | 13,769.35 | 23,199.02 | **-9,429.67** | **Net Sellers** |\n\n---\n\n### **2. Previous Session's Close (Monday, 21 December 2026)**\nThe Indian benchmark indices ended lower in the previous session, facing significant selling pressure in PSU banking, metal, and pharma counters.\n*   **NSE Nifty 50:** 25,562.55 (-166.00 points, -0.65%)\n*   **BSE Sensex:** 83,277.82 (-376.58 points, -0.45%)\n*   **Sector Focus:** The Nifty PSU Bank Index was the worst-performing sectoral index, falling by 4.30%.\n*   **Top Gainers (Nifty 50):** Titan Company (+1.70%), Bharat Electronics (BEL), Infosys.\n*   **Top Losers (Nifty 50):** Adani Enterprises (-5.03%), Dr. Reddy\u2019s Laboratories (-4.24%), Cipla (-4.02%).\n\n---\n\n### **3. Global & Overnight Cues**\n*   **US Markets:** Major indices gained strength overnight. Dow 30 closed at 49,799.80 (+0.45%), S&P 500 at 7,349.16 (+0.66%), and Nasdaq Composite at 25,017.30 (+0.52%).\n*   **US Futures:** Dow Futures (+0.24%), S&P 500 Futures (+0.10%), and Nasdaq 100 Futures (-0.14%) are trading mixed this morning.\n*   **Commodities & Currencies:** Gold (+0.09% at $3,639.10), Brent Crude (-0.19% at $90.44), and USD/INR closed at 92.37 in the previous session.\n*   **Indian ADRs:** Infosys ADR gained +1.00%, Wipro ADR rose +0.95%, whereas HDFC Bank ADR fell -0.28% and ICICI Bank ADR slipped -0.49%.\n\n---\n\n### **4. Key Corporate & Sectoral Headlines to Watch**\n\n*   **Sterling and Wilson Renewable Energy:** Secured two major orders valued at over \u20b92,520 crore, which includes a 600 MW solar and battery energy storage system (BESS) project for a PSU.\n*   **Bank of Maharashtra:** Reported a cyber fraud incident involving \u20b992.55 crore, leading to a decline of over 5% in its share price in the previous session.\n*   **IIFL Finance:** Shares fell 10% on Monday following updates on a potential tax penalty of \u20b99,292 crore.\n*   **City Union Bank:** Slumped 10% on Monday amidst investor concerns regarding its gold loan portfolio and latest RBI instructions for gold loan auctions.\n*   **Satin Creditcare Network:** Advanced its standalone AUM target of \u20b932,000 crore to FY29 from the previous projection of FY30.\n*   **Zetwerk Manufacturing:** Approved the incorporation of a wholly-owned subsidiary tasked with renewable energy generation, covering solar, wind, and green hydrogen projects.\n\n---\n\n### **5. Today's IPO Action (Opening for Subscription)**\nFour initial public offerings are opening today, Tuesday, 22 December 2026:\n1.  **Sagar Defence Engineering IPO:** Price Band: \u20b993\u2013\u20b998 (Deep-tech autonomous systems manufacturer).\n2.  **Supreet Chemicals IPO:** Price Band: \u20b9142 (Specialty chemical intermediates).\n3.  **Krishna Buildspace IPO:** (Infrastructure development).\n4.  **Maharaja Polyfab SME IPO:** (Polypropylene packaging products; fixed price of \u20b984 per share).\n\nAggregator Agent\n\nAs of 9:01 AM IST on Tuesday, 22 December 2026, the Indian market prepares for a potential recovery ahead of the 9:15 AM cash open. In the previous session on Monday, 21 December 2026, the Nifty 50 slipped 0.65% to close at 25,396.05. This decline was driven by aggressive foreign portfolio investor (FPI) outflows, with FIIs registering a net sell value of \u20b99,429.67 crore. However, domestic institutional investors (DIIs) offered a strong counter-cushion, net buying \u20b97,654.64 crore.\n\nThe global setup presents a positive but divergent backdrop. While Wall Street indices gained strength (S&P 500 +0.66%) and the GIFT Nifty points to a stronger opening, overnight ADRs highlight a sector-specific tug-of-war. Tech names like Infosys (+1.00%) and Wipro (+0.95%) gained, whereas banking giants HDFC Bank (-0.28%) and ICICI Bank (-0.49%) finished lower. \n\nThis sectoral split mirrors domestic cues. IT and consumption supported the previous session, whereas PSU banking suffered a 4.30% drop following a cybersecurity incident at Bank of Maharashtra. Today, traders will monitor Lupin\u2019s FDA approval, Vedanta Aluminium\u2019s buyback meet, and four new IPOs opening for subscription in a highly active primary market.",
-  "executiveSummary": "As of 9:01 AM IST on Tuesday, 22 December 2026, the Indian market prepares for a potential recovery ahead of the 9:15 AM cash open. In the previous session on Monday, 21 December 2026, the Nifty 50 slipped 0.65% to close at 25,396.05. This decline was driven by aggressive foreign portfolio investor (FPI) outflows, with FIIs registering a net sell value of \u20b99,429.67 crore. However, domestic institutional investors (DIIs) offered a strong counter-cushion, net buying \u20b97,654.64 crore.\n\nThe global setup presents a positive but divergent backdrop. While Wall Street indices gained strength (S&P 500 +0.66%) and the GIFT Nifty points to a stronger opening, overnight ADRs highlight a sector-specific tug-of-war. Tech names like Infosys (+1.00%) and Wipro (+0.95%) gained, whereas banking giants HDFC Bank (-0.28%) and ICICI Bank (-0.49%) finished lower. \n\nThis sectoral split mirrors domestic cues. IT and consumption supported the previous session, whereas PSU banking suffered a 4.30% drop following a cybersecurity incident at Bank of Maharashtra. Today, traders will monitor Lupin\u2019s FDA approval, Vedanta Aluminium\u2019s buyback meet, and four new IPOs opening for subscription in a highly active primary market.",
+  "summary": "Nifty Analysis Agent\n\n### Market Overview\n\nAs of 3:01 PM IST, the **Nifty 50** was at **25,417.55**, down **145.00 points** or **0.57%** from its previous close. Today\u2019s session opened at 25,570.90, reaching an intraday high of 25,609.55 and sinking to an intraday low of 25,247.85. The market breadth is heavily skewed towards the bears, with **10 advances**, **38 declines**, and **2 unchanged** stocks among the index constituents.\n\n---\n\n### Stock and Sectoral Analysis\n\n#### Top Performers (Intraday):\n* **Hindalco Industries:** 925.05 (+0.55%)\n* **Power Grid:** 267.95 (+0.47%)\n* **JSW Steel:** 1,306.50 (+0.46%)\n* **Eicher Motors:** 8,399.00 (+0.43%)\n* **Apollo Hospitals:** 9,634.50 (+0.40%)\n* **Axis Bank:** 1,398.10 (+0.40%)\n* **Titan Company:** 4,775.50 (+0.71%)\n\n#### Major Laggards (Intraday):\n* **SBI Life Insurance:** 1,745.90 (-2.53%)\n* **Asian Paints:** 2,486.40 (-2.49%)\n* **Shriram Finance:** 864.95 (-2.14%)\n* **Tata Consumer Products:** 1,131.70 (-2.01%)\n* **Bharti Airtel:** 1,981.50 (-1.76%)\n* **InterGlobe Aviation (IndiGo):** 5,449.00 (-1.73%)\n\n#### Market Triggers:\nEquity benchmarks faced consistent intraday pressure amid risk-off cues. Market sentiment remains dampened by elevated geopolitical friction, rising global bond yields (with the US 10-year Treasury yield hovering over 5%), and persistent foreign institutional investor (FII) outflows pulling liquid capital out of emerging market equities. Furthermore, the sharp jump in crude oil prices acts as a structural headwind for the Indian economy, driving broad-based declines across consumer discretionary, financials, and telecom sectors, while defensives like healthcare and select metals find minor support.\n\n---\n\n### Global setup\n* US markets ended higher (S&P 500 +0.66%), but negative Nasdaq 100 Futures (-0.95%) and falling Asian indices (Nikkei -0.69%) weighed on the Indian session.\n* Commodities saw gold down 0.74% to $3,609.00, while Brent crude oil surged 0.98% to $91.50, signaling inflationary risk for domestic markets.\n* Bitcoin rose 2.18% to $45,598.13, and the US Dollar Index traded flat to lower at 106.09.\n* ADRs diverged: IT names Infosys (+1.00%) and Wipro (+0.95%) held gains, while banking giants HDFC Bank (-0.28%) and ICICI Bank (-0.49%) pointed to the financial sector weakness seen today.\n\nNifty Flow Agent\n\n### **Global Market Cues and ADR Analysis**\n\nThe overnight cues from global markets present a mixed backdrop for Indian equities:\n*   **US Markets:** Wall Street had a positive overnight session with the S&P 500 up +0.66% and the Nasdaq Composite gaining +0.52%. However, the morning futures show negative pressure, with Nasdaq 100 Futures trading down by -0.95%.\n*   **Commodities & Currencies:** Elevated Brent crude oil prices (sitting around $91.50 per barrel) and a sharp rise in the 10-year US Treasury yield (pushing back above the critical 5% threshold) have injected inflation and interest rate anxieties globally. Crucially, the USD/INR opened higher at 92.78 (+0.45%), indicating a weakening rupee which typically weighs on domestic equity sentiment.\n*   **Indian ADRs:** Overseas ADR trading yielded mixed signals. Tech names Infosys (+1.00%) and Wipro (+0.95%) posted overnight gains, while banking heavyweights HDFC Bank (-0.28%) and ICICI Bank (-0.49%) experienced minor pullbacks, signaling pressure on the domestic financial sector.\n\n---\n\n### **Intraday Market Update (as of 3:01 PM IST)**\n\nIndian benchmark indices have experienced a highly volatile session today, Tuesday, 22 December 2026. \n\n*   **Intraday Trajectory:** After starting on a muted note, the domestic indices experienced a severe midday slump. By 12:53 PM, a wave of broad-based selling pushed the BSE Sensex down by over 1,125 points to a low of 82,246.47, while the Nifty 50 plunged below the 25,300 level to touch an intraday low of 25,263.20.\n*   **Afternoon Recovery:** Over the last hour, the benchmarks have seen aggressive dip-buying, paring more than half of the day's losses. **As of 3:01 PM IST, the Nifty 50 was at 25,413.95**, down 148.60 points or 0.58%. Meanwhile, the BSE Sensex stands at **82,700.94**, down 576.88 points.\n*   **Sector Highlights:** Banking, Financial Services, Media, and Realty indices faced the heaviest selling pressure earlier today, sliding up to 2%. Defensive sectors, particularly Pharma and Healthcare, have outperformed to help drive the late-afternoon recovery, with Titan and Tata Consumer Products leading the rebound in the Nifty 50 basket.\n\n---\n\n### **FII/DII Flow Status**\n\n*   **For December 22, 2026:** FII/DII flow figures for today's session are **not published yet** because the Indian trading session is still active and ongoing.\n*   **Previous Session Flow (December 21, 2026):** For context, flow data retrieved from the NSE API for yesterday's completed trading session shows heavy net selling from foreign portfolio investors:\n    *   **Foreign Institutional Investors (FIIs/FPIs):** Bought \u20b913,769.35 crore, Sold \u20b923,199.02 crore, resulting in a **net outflow of \u20b99,429.67 crore**.\n    *   **Domestic Institutional Investors (DIIs):** Bought \u20b921,493.93 crore, Sold \u20b913,839.29 crore, resulting in a **net inflow of \u20b97,654.64 crore**.\n\nAggregator Agent\n\nAs of 3:01 PM IST on Tuesday, December 22, 2026, the Nifty 50 was at 25,417.55, down 145.00 points (0.57%), recovering partially from an intraday low of 25,247.85. Global cues and institutional flow trends presented contrasting signals but aligned to put pressure on the domestic market; while overnight US indices ended higher, negative Nasdaq 100 futures and falling Asian indices dominated today's sentiment. Crucially, a surging Brent crude oil price ($91.50) and the US 10-year Treasury yield crossing 5% triggered widespread risk-off sentiment. \n\nThis macroeconomic pressure aligned with institutional trends from the previous session on December 21, which saw a massive net FII outflow of \u20b99,429.67 crore, comfortably outpacing a net DII inflow of \u20b97,654.64 crore. Indian ADRs pre-empted this action, as weakness in HDFC and ICICI Bank ADRs foretold the heavy selling seen across domestic financials. For today's active session of December 22, FII/DII flow figures are not published yet. \n\nIntraday, consumer discretionary and financial laggards like Asian Paints and Shriram Finance led the decline, while late-afternoon dip-buying in defensive names like Titan, Apollo Hospitals, and Hindalco helped pare the deeper midday losses.",
+  "executiveSummary": "As of 3:01 PM IST on Tuesday, December 22, 2026, the Nifty 50 was at 25,417.55, down 145.00 points (0.57%), recovering partially from an intraday low of 25,247.85. Global cues and institutional flow trends presented contrasting signals but aligned to put pressure on the domestic market; while overnight US indices ended higher, negative Nasdaq 100 futures and falling Asian indices dominated today's sentiment. Crucially, a surging Brent crude oil price ($91.50) and the US 10-year Treasury yield crossing 5% triggered widespread risk-off sentiment. \n\nThis macroeconomic pressure aligned with institutional trends from the previous session on December 21, which saw a massive net FII outflow of \u20b99,429.67 crore, comfortably outpacing a net DII inflow of \u20b97,654.64 crore. Indian ADRs pre-empted this action, as weakness in HDFC and ICICI Bank ADRs foretold the heavy selling seen across domestic financials. For today's active session of December 22, FII/DII flow figures are not published yet. \n\nIntraday, consumer discretionary and financial laggards like Asian Paints and Shriram Finance led the decline, while late-afternoon dip-buying in defensive names like Titan, Apollo Hospitals, and Hindalco helped pare the deeper midday losses.",
   "bias": "Bearish",
   "keyLevels": [
-    "Close 25,396.05"
+    "3:01 PM IST 25,417.55"
   ],
   "watchlist": [],
-  "headlines": [
-    "### Top Financial Headlines & News Triggering Domestic Cues",
-    "### **4. Key Corporate & Sectoral Headlines to Watch**",
-    "**Sagar Defence Engineering IPO:** Price Band: \u20b993\u2013\u20b998 (Deep-tech autonomous systems manufacturer).",
-    "**Supreet Chemicals IPO:** Price Band: \u20b9142 (Specialty chemical intermediates).",
-    "**Krishna Buildspace IPO:** (Infrastructure development).",
-    "**Maharaja Polyfab SME IPO:** (Polypropylene packaging products; fixed price of \u20b984 per share)."
-  ],
+  "headlines": [],
   "globalTape": {
-    "updatedAt": "2026-12-22T03:31:03.102Z",
+    "updatedAt": "2026-12-22T09:31:03.861Z",
     "items": [
       {
         "label": "Dow 30 (Close)",
         "last": 49799.8,
         "changePercent": 0.45,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "S&P 500 (Close)",
         "last": 7349.16,
         "changePercent": 0.66,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Nasdaq Composite (Close)",
         "last": 25017.3,
         "changePercent": 0.52,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
-        "label": "FTSE 100 (Close)",
-        "last": 10753.5,
-        "changePercent": 0.64,
+        "label": "FTSE 100 (Open)",
+        "last": 10805.9,
+        "changePercent": 0.49,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
-        "label": "DAX (Close)",
-        "last": 25787,
-        "changePercent": 1.26,
+        "label": "DAX (Open)",
+        "last": 26038.4,
+        "changePercent": 0.98,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Nikkei 225 (Close)",
-        "last": 61489.3,
-        "changePercent": 0.08,
+        "last": 61013.6,
+        "changePercent": -0.69,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
-        "label": "Shanghai Composite (Open)",
-        "last": 3610.34,
-        "changePercent": -0.38,
+        "label": "Shanghai Composite (Close)",
+        "last": 3603.06,
+        "changePercent": -0.59,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Dow 30 Futures (Open)",
-        "last": 50330,
-        "changePercent": 0.24,
+        "last": 50305,
+        "changePercent": 0.2,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "S&P 500 Futures (Open)",
-        "last": 7422,
-        "changePercent": 0.1,
+        "last": 7395.75,
+        "changePercent": -0.26,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Nasdaq 100 Futures (Open)",
-        "last": 28139.2,
-        "changePercent": -0.14,
+        "last": 27910.5,
+        "changePercent": -0.95,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "FTSE 100 Futures (Open)",
-        "last": 10825.8,
-        "changePercent": 0.24,
+        "last": 10824.8,
+        "changePercent": 0.56,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "DAX Futures (Open)",
-        "last": 26112,
-        "changePercent": 0.4,
+        "last": 26295.5,
+        "changePercent": 1.11,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "US Dollar Index (Open)",
-        "last": 106.27,
-        "changePercent": 0.11,
+        "last": 106.089,
+        "changePercent": -0.06,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
-        "label": "S&P 500 VIX (Close)",
-        "last": 17,
-        "changePercent": -2.24,
+        "label": "S&P 500 VIX (Open)",
+        "last": 17.49,
+        "changePercent": 2.88,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Gold (Open)",
-        "last": 3639.1,
-        "changePercent": 0.09,
+        "last": 3609,
+        "changePercent": -0.74,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Silver (Open)",
-        "last": 42.155,
-        "changePercent": -0.36,
+        "last": 41.54,
+        "changePercent": -1.81,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Copper (Open)",
-        "last": 5.495,
-        "changePercent": 0.23,
+        "last": 5.461,
+        "changePercent": -0.39,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Crude Oil (Open)",
-        "last": 81.46,
-        "changePercent": -0.26,
+        "last": 82.43,
+        "changePercent": 0.93,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Brent Oil (Open)",
-        "last": 90.44,
-        "changePercent": -0.19,
+        "last": 91.5,
+        "changePercent": 0.98,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Natural Gas (Open)",
-        "last": 3.526,
-        "changePercent": 0.77,
+        "last": 3.612,
+        "changePercent": 3.23,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "EUR/USD (Open)",
-        "last": 1.0686,
-        "changePercent": -0.1,
+        "last": 1.0708,
+        "changePercent": 0.1,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "USD/JPY (Open)",
-        "last": 161.71,
-        "changePercent": 0.04,
+        "last": 161.47,
+        "changePercent": -0.11,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "GBP/USD (Open)",
-        "last": 1.2753,
-        "changePercent": -0.14,
+        "last": 1.2775,
+        "changePercent": 0.03,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "USD/CHF (Open)",
-        "last": 0.8663,
-        "changePercent": 0.05,
+        "last": 0.8654,
+        "changePercent": -0.06,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "USD/CAD (Open)",
-        "last": 1.4375,
-        "changePercent": 0.03,
+        "last": 1.4366,
+        "changePercent": -0.03,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "AUD/USD (Open)",
-        "last": 0.6483,
-        "changePercent": -0.09,
+        "last": 0.6499,
+        "changePercent": 0.15,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "USD/CNY (Open)",
-        "last": 6.707,
-        "changePercent": 0.01,
+        "last": 6.7055,
+        "changePercent": -0.01,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
-        "label": "USD/INR (Close)",
-        "last": 92.37,
-        "changePercent": 0,
+        "label": "USD/INR (Open)",
+        "last": 92.785,
+        "changePercent": 0.45,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-22T03:31:02.787Z"
+        "updatedAt": "2026-12-22T09:31:03.144Z"
       },
       {
         "label": "Bitcoin BTC.CM= (Open)",
-        "last": 45635.4,
-        "changePercent": -2.31,
+        "last": 45598.13,
+        "changePercent": 2.18,
         "source": "CNBC / Commodities",
-        "updatedAt": "2026-12-22T03:31:03.102Z"
+        "updatedAt": "2026-12-22T09:31:03.861Z"
       },
       {
         "label": "Infosys INFY (Close)",
         "last": 12.13,
         "changePercent": 1,
-        "extendedChangePercent": -1.24,
+        "extendedChangePercent": -0.25,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-22T03:31:03.100Z"
+        "updatedAt": "2026-12-22T09:31:03.380Z"
       },
       {
         "label": "Wipro WIT (Open)",
@@ -256,15 +249,15 @@
         "changePercent": 0.95,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-22T03:31:03.101Z"
+        "updatedAt": "2026-12-22T09:31:03.380Z"
       },
       {
-        "label": "HDFC Bank HDB (Open)",
+        "label": "HDFC Bank HDB (Close)",
         "last": 28.56,
         "changePercent": -0.28,
-        "extendedChangePercent": -1.36,
+        "extendedChangePercent": -1.8,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-22T03:31:03.101Z"
+        "updatedAt": "2026-12-22T09:31:03.380Z"
       },
       {
         "label": "ICICI Bank IBN (Open)",
@@ -272,15 +265,15 @@
         "changePercent": -0.49,
         "extendedChangePercent": -1.57,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-22T03:31:03.101Z"
+        "updatedAt": "2026-12-22T09:31:03.380Z"
       },
       {
-        "label": "Dr Reddy's RDY (Open)",
+        "label": "Dr Reddy's RDY (Close)",
         "last": 14.61,
         "changePercent": -0.34,
-        "extendedChangePercent": -0.07,
+        "extendedChangePercent": -1.37,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-22T03:31:03.101Z"
+        "updatedAt": "2026-12-22T09:31:03.380Z"
       },
       {
         "label": "MakeMyTrip MMYT (Open)",
@@ -288,100 +281,100 @@
         "changePercent": -0.48,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-22T03:31:03.101Z"
+        "updatedAt": "2026-12-22T09:31:03.380Z"
       }
     ]
   },
   "marketSignals": {
     "positioningLabel": "Call-side hedge build",
-    "positioningStrike": 25600,
+    "positioningStrike": 25500,
     "divergenceSummary": "Aligned sentiment",
     "divergenceCount": 0,
-    "trapRiskLabel": "Upside trap @ 25500",
+    "trapRiskLabel": "No clear trap",
     "fiiNetCrores": -9429.67,
     "diiNetCrores": 7654.64,
     "tradedValueCrores": 0.0,
-    "spot": 25365.7
+    "spot": 25421.9
   },
   "finbert": {
     "model": "lexicon-fallback",
     "engine": "Lexicon (offline)",
-    "bias": "Bullish",
-    "note": "Mildly positive news tone",
-    "analysis": "Recent market news shows a mildly positive news tone, with most headlines leaning supportive. The most supportive headline: \"Motilal Oswal bullish on 'Hospitality'; prefers Indian Hotels, Lemon Tree\".",
+    "bias": "Bearish",
+    "note": "Moderately cautious news tone",
+    "analysis": "Recent market news shows a moderately cautious news tone, with most headlines flagging caution. The most supportive headline: \"Buying a house amid AI uncertainty? Stress-test your finances first\". The most cautious headline: \"Hubtown, Ratnaveer Precision, AGI Infra, Marsons freeze at 20% lower limit\".",
     "headlines": [
       {
-        "title": "Business Standard - Samriddhi | Uttar Pradesh",
+        "title": "Hubtown, Ratnaveer Precision, AGI Infra, Marsons freeze at 20% lower limit",
+        "label": "negative",
+        "sentiment": "Strongly negative"
+      },
+      {
+        "title": "Banks face worst cash crunch since 2010 as liquidity deficit hits \u20b93.4 trn",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "Delhi weather today: Capital wakes up to chilly morning at 12\u00b0C as AQI hits 352",
+        "title": "RBI consults banks on rebuilding FX reserves without hurting rupee",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "Motilal Oswal bullish on 'Hospitality'; prefers Indian Hotels, Lemon Tree",
+        "title": "New LPG connections resume with 10-kg cylinders, but they will cost more",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "Buying a house amid AI uncertainty? Stress-test your finances first",
         "label": "positive",
         "sentiment": "Strongly positive"
       },
       {
-        "title": "Kotak Neo raises HAL target price; 'Buy' rating on Alivus Life; here's why",
+        "title": "IIT Madras placement: Andhra village student Vedmanvit Reddy lands  \u20b92.25 crore job offer from IMC Quant",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "Stocks to watch: BEML, HCLTech, Vedanta, Allcargo Global, Crystal Crop",
+        "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
+        "label": "negative",
+        "sentiment": "Strongly negative"
+      },
+      {
+        "title": "ECB\u2019s Kazaks Says Some Rate Increase May Still Be Needed",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "BOJ\u2019s Indicator of Inflation Trend Hits Highest Since 2023",
+        "label": "negative",
+        "sentiment": "Strongly negative"
+      },
+      {
+        "title": "CM Kamal Yojana first instalment, 2,500 scooties for girls, hospital inauguration: Agenda of PM Modi\u2019s Varanasi visit",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "Sri Lanka and Nepal plan to leverage Indian experience in supplying drinking tap water",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "Bank of Maharashtra cyber fraud: Pune Police detain six, freeze  \u20b915 crore as probe into  \u20b990 crore scam intensifies",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "Singaporeans Brace for Persistent Living Costs Pressure in 2027",
+        "label": "negative",
+        "sentiment": "Strongly negative"
+      },
+      {
+        "title": "The twin export push: Bangladesh gets UN lifeline; India seals trade deals",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
         "title": "China\u2019s Rare-Earth Magnet Exports to US Highest Since Early 2025",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "India ChatGPT's largest market by weekly active users: OpenAI report",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "Centre tightens immigration rules: Foreigners, OCI cardholders barred from protests - key changes explained",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "Petrol, diesel prices today, December 22: Check latest rates in Delhi, Mumbai, Noida and other cities",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand",
-        "label": "positive",
-        "sentiment": "Strongly positive"
-      },
-      {
-        "title": "Jensen Huang scandal fallout: US Congress passes legislation aimed at stricter export controls on AI chips to China",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "Govt turns to AI to improve highway project reports",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "Venezuela Overhauls Tax Laws in Bid to Attract Investment",
-        "label": "neutral",
-        "sentiment": "Neutral"
-      },
-      {
-        "title": "Argentine Economy Flatlines Ahead of Milei\u2019s Reelection Bid",
         "label": "neutral",
         "sentiment": "Neutral"
       }
