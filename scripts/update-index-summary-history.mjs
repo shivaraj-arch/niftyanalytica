@@ -1,6 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
+import { buildClosedMarketStatus, fetchIndexSummary } from "./lib/nse-mcp.mjs";
+
 const SNAPSHOT_FILE = path.resolve("data/live-snapshot.json");
 const HISTORY_FILE = path.resolve("data/index-summary-history.csv");
 const IST_TIME_ZONE = "Asia/Kolkata";
@@ -79,15 +81,29 @@ async function loadExistingRows() {
 
 async function main() {
   const snapshot = JSON.parse(await fs.readFile(SNAPSHOT_FILE, "utf8"));
-  const metadata = snapshot.contributors?.metadata ?? buildMetadataFallback(snapshot);
-  const marketStatus = snapshot.marketStatus ?? buildMarketStatusFallback(snapshot);
-
-  if (!metadata || !marketStatus) {
-    throw new Error("Missing contributors metadata or market status in live snapshot.");
-  }
+  const snapshotMetadata = snapshot.contributors?.metadata ?? buildMetadataFallback(snapshot);
+  const snapshotStatus = snapshot.marketStatus ?? buildMarketStatusFallback(snapshot);
 
   const fetchedAt = snapshot.fetchedAt ?? new Date().toISOString();
   const date = process.env.NSE_INDEX_HISTORY_DATE || toIstIsoDate(new Date(fetchedAt));
+
+  // The published close beats whatever the live scrape held at 19:45. Fields
+  // bhavcopy does not carry (ffmc_sum, timeVal) still come from the snapshot.
+  const mcpSummary = await fetchIndexSummary({
+    date,
+    indexName: snapshotMetadata?.indexName ?? "NIFTY 50",
+  });
+
+  const metadata = mcpSummary ? { ...snapshotMetadata, ...mcpSummary } : snapshotMetadata;
+  const marketStatus = snapshotStatus
+    ?? (mcpSummary ? buildClosedMarketStatus(date, mcpSummary) : null);
+
+  if (!metadata || !marketStatus) {
+    throw new Error(
+      "No index summary for this date: NSE MCP served none and the live snapshot "
+      + "has no contributors metadata or market status.",
+    );
+  }
   const header = [
     "date",
     "fetchedAt",
@@ -131,7 +147,8 @@ async function main() {
 
   await fs.mkdir(path.dirname(HISTORY_FILE), { recursive: true });
   await fs.writeFile(HISTORY_FILE, `${nextRows.join("\n")}\n`, "utf8");
-  console.log(`Updated ${path.relative(process.cwd(), HISTORY_FILE)} for ${date}`);
+  console.log(`Updated ${path.relative(process.cwd(), HISTORY_FILE)} for ${date} `
+    + `from ${mcpSummary ? mcpSummary.source : "live-snapshot"}`);
 }
 
 main().catch((error) => {

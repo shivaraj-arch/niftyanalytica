@@ -159,6 +159,10 @@ jobs:
           echo "::warning::Market activity archive sync failed (exit ${status}); committing the rest of tonight's data, then failing this run."
           echo "ARCHIVE_SYNC_FAILED=true" >> "$GITHUB_ENV"
 
+      # Both steps take the day's published close from NSE's bhavcopy MCP
+      # server, which needs no session and has not refused a runner, and fall
+      # back to the scraped snapshot when it has no row for the date. Set
+      # NSE_MCP_DISABLED=1 on either step to pin it to the snapshot.
       - name: Cache daily index summary
         if: ${{ env.SKIP_SYNC != 'true' }}
         run: node scripts/cache-daily-index-summary.mjs

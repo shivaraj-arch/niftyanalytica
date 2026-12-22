@@ -1,6 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
+import { buildClosedMarketStatus, fetchIndexSummary } from "./lib/nse-mcp.mjs";
+
 const SNAPSHOT_FILE = path.resolve("data/live-snapshot.json");
 const OUTPUT_DIR = path.resolve("data/index-cache");
 const IST_TIME_ZONE = "Asia/Kolkata";
@@ -67,24 +69,43 @@ function toIstIsoDate(date = new Date()) {
 async function main() {
   const snapshot = JSON.parse(await fs.readFile(SNAPSHOT_FILE, "utf8"));
   const date = process.env.NSE_INDEX_CACHE_DATE || toIstIsoDate(new Date(snapshot.fetchedAt || Date.now()));
-  const contributorsMetadata = snapshot.contributors?.metadata ?? buildMetadataFallback(snapshot);
-  const marketStatus = snapshot.marketStatus ?? buildMarketStatusFallback(snapshot);
+  const snapshotMetadata = snapshot.contributors?.metadata ?? buildMetadataFallback(snapshot);
+  const snapshotStatus = snapshot.marketStatus ?? buildMarketStatusFallback(snapshot);
+
+  // NSE's bhavcopy is the published close; the snapshot is whatever the live
+  // scrape happened to hold when this ran. Prefer the former for the fields it
+  // carries, and keep the snapshot's own (ffmc_sum, timeVal, 52-week range),
+  // which the end-of-day file does not report.
+  const mcpSummary = await fetchIndexSummary({
+    date,
+    indexName: snapshotMetadata?.indexName ?? "NIFTY 50",
+  });
+
+  const contributorsMetadata = mcpSummary
+    ? { ...snapshotMetadata, ...mcpSummary }
+    : snapshotMetadata;
+  const marketStatus = snapshotStatus
+    ?? (mcpSummary ? buildClosedMarketStatus(date, mcpSummary) : null);
 
   const payload = {
     date,
     fetchedAt: snapshot.fetchedAt ?? null,
+    source: mcpSummary ? mcpSummary.source : "live-snapshot",
     contributorsMetadata,
     marketStatus,
   };
 
   if (!payload.contributorsMetadata || !payload.marketStatus) {
-    throw new Error("Missing contributors metadata or market status in live snapshot.");
+    throw new Error(
+      "No index summary for this date: NSE MCP served none and the live snapshot "
+      + "has no contributors metadata or market status.",
+    );
   }
 
   await fs.mkdir(OUTPUT_DIR, { recursive: true });
   const outputFile = path.join(OUTPUT_DIR, `${date}.json`);
   await fs.writeFile(outputFile, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
-  console.log(`Updated ${path.relative(process.cwd(), outputFile)}`);
+  console.log(`Updated ${path.relative(process.cwd(), outputFile)} from ${payload.source}`);
 }
 
 main().catch((error) => {
