@@ -1,287 +1,357 @@
 {
   "marketTape": {
-    "updatedAt": "2026-12-24T09:31:03.921Z",
+    "updatedAt": "2026-12-24T14:30:06.019Z",
     "items": [
       {
         "label": "Dow 30 (Close)",
         "last": 50106.5,
         "changePercent": 0.65,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "S&P 500 (Close)",
         "last": 7378.44,
         "changePercent": 0.82,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Nasdaq Composite (Close)",
         "last": 25029,
         "changePercent": 1.14,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
-        "label": "FTSE 100 (Open)",
-        "last": 10950.3,
-        "changePercent": 0.39,
+        "label": "FTSE 100 (Close)",
+        "last": 10946.3,
+        "changePercent": 0.36,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "DAX (Close)",
         "last": 26305.6,
         "changePercent": 1.41,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Nikkei 225 (Close)",
         "last": 60615.4,
         "changePercent": 0.7,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Shanghai Composite (Close)",
         "last": 3583.72,
         "changePercent": 0.14,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Dow 30 Futures (Open)",
-        "last": 50630,
-        "changePercent": 0.29,
+        "last": 50643,
+        "changePercent": 0.31,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "S&P 500 Futures (Open)",
-        "last": 7456.75,
-        "changePercent": 0.2,
+        "last": 7464.25,
+        "changePercent": 0.31,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Nasdaq 100 Futures (Open)",
-        "last": 28192.5,
-        "changePercent": 0.18,
+        "last": 28233.2,
+        "changePercent": 0.32,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
-        "label": "FTSE 100 Futures (Open)",
-        "last": 10967,
-        "changePercent": 0.39,
+        "label": "FTSE 100 Futures (Close)",
+        "last": 10967.5,
+        "changePercent": 0.4,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "DAX Futures (Close)",
         "last": 26598,
         "changePercent": 1.59,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "US Dollar Index (Open)",
-        "last": 106.344,
-        "changePercent": -0.02,
+        "last": 106.087,
+        "changePercent": -0.26,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "S&P 500 VIX (Open)",
-        "last": 15.61,
-        "changePercent": -0.45,
+        "last": 15.4,
+        "changePercent": -1.79,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Gold (Open)",
-        "last": 3675.2,
-        "changePercent": 1.56,
+        "last": 3649.6,
+        "changePercent": 0.86,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Silver (Open)",
-        "last": 42.87,
-        "changePercent": 2.54,
+        "last": 42.655,
+        "changePercent": 2.03,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Copper (Open)",
-        "last": 5.52,
-        "changePercent": 0.89,
+        "last": 5.541,
+        "changePercent": 1.27,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Crude Oil (Open)",
-        "last": 80.68,
-        "changePercent": -0.75,
+        "last": 80.43,
+        "changePercent": -1.06,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Brent Oil (Open)",
-        "last": 89.99,
-        "changePercent": -0.73,
+        "last": 89.91,
+        "changePercent": -0.82,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Natural Gas (Open)",
-        "last": 3.429,
-        "changePercent": -3.22,
+        "last": 3.424,
+        "changePercent": -3.36,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "EUR/USD (Open)",
-        "last": 1.0673,
-        "changePercent": -0.01,
+        "last": 1.0708,
+        "changePercent": 0.32,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "USD/JPY (Open)",
-        "last": 161.92,
-        "changePercent": 0.06,
+        "last": 161.83,
+        "changePercent": 0,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "GBP/USD (Open)",
-        "last": 1.2759,
-        "changePercent": 0.07,
+        "last": 1.2785,
+        "changePercent": 0.27,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "USD/CHF (Open)",
-        "last": 0.8653,
-        "changePercent": 0.05,
+        "last": 0.863,
+        "changePercent": -0.22,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "USD/CAD (Open)",
-        "last": 1.4361,
-        "changePercent": -0.04,
+        "last": 1.4335,
+        "changePercent": -0.22,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "AUD/USD (Open)",
-        "last": 0.6513,
-        "changePercent": 0.15,
+        "last": 0.6524,
+        "changePercent": 0.32,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
-        "label": "USD/CNY (Open)",
-        "last": 6.6798,
-        "changePercent": -0.36,
+        "label": "USD/CNY (Close)",
+        "last": 6.6786,
+        "changePercent": -0.38,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "USD/INR (Open)",
-        "last": 92.9525,
-        "changePercent": 0.12,
+        "last": 92.8371,
+        "changePercent": -0.01,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2026-12-24T09:31:03.669Z"
+        "updatedAt": "2026-12-24T14:30:05.688Z"
       },
       {
         "label": "Bitcoin BTC.CM= (Open)",
-        "last": 48162.45,
-        "changePercent": 2.18,
+        "last": 48339.6,
+        "changePercent": 2.55,
         "source": "CNBC / Commodities",
-        "updatedAt": "2026-12-24T09:31:03.921Z"
+        "updatedAt": "2026-12-24T14:30:05.918Z"
       },
       {
-        "label": "Infosys INFY (Close)",
-        "last": 11.97,
-        "changePercent": -1.16,
-        "extendedChangePercent": -1.25,
+        "label": "Infosys INFY (Open)",
+        "last": 11.86,
+        "changePercent": -0.92,
+        "extendedChangePercent": -1,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-24T09:31:03.909Z"
+        "updatedAt": "2026-12-24T14:30:06.019Z"
       },
       {
-        "label": "Wipro WIT (Open)",
+        "label": "Wipro WIT (Close)",
         "last": 2.08,
-        "changePercent": -1.42,
-        "extendedChangePercent": 0,
+        "changePercent": 0,
+        "extendedChangePercent": -1.44,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-24T09:31:03.909Z"
+        "updatedAt": "2026-12-24T14:30:06.019Z"
       },
       {
         "label": "HDFC Bank HDB (Open)",
-        "last": 28.23,
-        "changePercent": -0.14,
-        "extendedChangePercent": 0.57,
+        "last": 28,
+        "changePercent": -0.81,
+        "extendedChangePercent": -1.31,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-24T09:31:03.909Z"
+        "updatedAt": "2026-12-24T14:30:06.019Z"
       },
       {
         "label": "ICICI Bank IBN (Open)",
-        "last": 36.82,
-        "changePercent": 0.03,
+        "last": 36.8,
+        "changePercent": -0.05,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-24T09:31:03.909Z"
+        "updatedAt": "2026-12-24T14:30:06.019Z"
       },
       {
         "label": "Dr Reddy's RDY (Close)",
         "last": 14.74,
-        "changePercent": 0.96,
-        "extendedChangePercent": -0.54,
+        "changePercent": 0,
+        "extendedChangePercent": -0.61,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-24T09:31:03.909Z"
+        "updatedAt": "2026-12-24T14:30:06.019Z"
       },
       {
         "label": "MakeMyTrip MMYT (Open)",
         "last": 56.03,
-        "changePercent": -0.18,
+        "changePercent": 0,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2026-12-24T09:31:03.909Z"
+        "updatedAt": "2026-12-24T14:30:06.019Z"
       }
     ],
-    "ageMinutes": 0.10639371666666667,
+    "ageMinutes": 1.1551072,
     "origin": "supabase",
     "sourceErrors": []
   },
   "newsFeed": {
-    "updatedAt": "2026-12-24T15:03:26.122143+05:30",
-    "updatedAtLabel": "24 Dec 2026, 03:03:26 PM IST",
+    "updatedAt": "2026-12-24T20:03:48.565582+05:30",
+    "updatedAtLabel": "24 Dec 2026, 08:03:48 PM IST",
     "items": [
       {
         "source": "Business Standard",
-        "title": "Bondada Engineering shares jump 17% on \u20b95,600 crore BharatNet project win",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa2FvVXoxd1c1RFZTbTl0cHFzNGlDckdxTXR6YTVvTFR4OFhFNVAyclYwX0RzRzZnSm9Od3ppX3AzU0tqTTRURWlnV0pqWDRnWUllZFgwdXEtNFV3cERvOGRPbnZWNC05eEQwRXZVQkh0NjdTdE0tTmhmeFZCU3RNV3hsQmtkcmFTOUJpd1g0NXlmT1JYSkNwNDRxQmVxaFdvcmlsZnhOZEE1X3Y3UEdJNTJOTV9nczFES3ZSZnRVOXNmVkJOT3B0VGNELVI5X2FTRG0zSdIB2gFBVV95cUxOZW1ETFRINmJaLXZnd0ZBU2FOMDFNdlR5RmFMM1BpdnF1Y0htMHpSdUdzQ3Rrb080SkREMHFBcF9MWXlvYldOYkRWbnVIc1BRbGt5V1htS25tbXdZYUJmdFd0anZiNkQ4bzdSYUFzR2FLelVaV25sTlNGckE1cV9YUDdBMTJ5U25YLVhJM2FRT0dreUVRZERheElIMHRPWGVzUW9LSXZvc2VUYVRxdWdhWVpZbWhRekRmU2FsOGxEQzhVeGp3WDN2UkZWNkluYkluanhhZ0JZT2hpZw?oc=5",
-        "publishedAt": "2026-12-24T14:50:48+05:30",
-        "publishedAtLabel": "24 Dec 2026, 02:50:48 PM IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Paying  \u20b9800/kg for fake ghee? ED busts palm oil adulteration racket in Telangana, Andhra",
-        "link": "https://www.livemint.com/news/india/paying-800-kg-for-fake-ghee-ed-busts-palm-oil-adulteration-racket-in-telangana-andhra-11798101864121.html",
-        "publishedAt": "2026-12-24T14:29:59+05:30",
-        "publishedAtLabel": "24 Dec 2026, 02:29:59 PM IST"
+        "title": "Why are Indian banks suddenly short of cash? | Liquidity crunch | Banking news",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVXVsbHV3aTBNaUtjS2QwM3oxZWs5eklJbXk3Tk4zNmQ1OGtzNFJlTlMwb3pGZXl0RDZfaXZ5aGVmcFNVNjY2TlhmczJJekJ0SUxLR3pCYmx0UnlFeHQ3WDFwN0NDSXpMcENRWE1sbGpIQmxSdFlGZkxsS2NaVGR5VVZzVnZBVDFzdEVNQTBJdzJkcFpXdzkyWmVUUXpUVlIzcVh4aXNvcnVhRjVvSDV4MUktZURqemthNjZRNnZraFdHdzJkVTV1eEFaNkRMcE4tX3ZEb2Rn0gHbAUFVX3lxTFBtSFkyRTNSWHVsOEliSzREQjVnU0JUTG1uSHYxS3RSbXpMVWNFU0M0Z3pVTjVUNFVYUDF6NWRaVmFnTHNnMW1XMXRiNzlzSWNiRTVzRVEtZE14ZmZxNnpIMVdQeFMxc2trT2ZlVGJnaWRTTDVzZmtqMEstQ292dTU5al83OVFHeTlaN19TWG1zZGNoRVRnZWJCRVZBekVudGtibDJBbmYyV21nVk0tWGQ1MGViSXZ3b2EzdFFCbU1YSFpJOFNxQWdEM0NmWkNQNjNxVUlUdkhWNHIyNA?oc=5",
+        "publishedAt": "2026-12-24T19:36:00+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:36:00 PM IST"
       },
       {
         "source": "Business Standard",
-        "title": "HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3UzX201WmZROEZLdXhrdE1vTE9RSXVvcGN0UDk4QWpyV3k4RGhRaS13SENTTGt4V2NINm94Z0trY2JlNUVJLW5lb2xVd3E2aVpnUUNXcENYLVFiZ1g5a2IxRmVDNGx1N2puYVEzZzdiRVAwNGhkRkhCZnRqS0I1enRsTkEyUUdVTDYtZ2tMeWxTV053UUpTWk5GbEk4MldtRjRrdUxQUG5DQlg5SzdhUzI0MnlnczUzUm5SUjg0OVAyVnBWaUpGRldqb2LSAdIBQVVfeXFMT2hYX0cya180MlUwazV2NjVlSWJONktqUUpSRkNGNEltUTdkWV9xSDRudWtEMDkwYlJCZ19Id2RKYWJoUkZXSjlhbC1mdjlwXy1DWG9DTkNXWDRkeGtvZHhZZzhWZl9EcDBDbWl2dVpNYkM1ZU1vOVhLOTZ3aDdJVXNJejJXZ2NMTmU0Yno3LTRMbm1OVEpONElJMFdRZ2NfNVBfSmZiVnhMWDN3VmpKWURDc3J3b2ZxWmxEUXEwUFh1eDhWX3BfNGFNRUpKZHlvOUtB?oc=5",
-        "publishedAt": "2026-12-24T14:21:00+05:30",
-        "publishedAtLabel": "24 Dec 2026, 02:21:00 PM IST"
+        "title": "Just 0.2% of investors drive over 80% of NSE cash market turnover",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDhUc3ZfQ0hZN1hUd2c0V3dmY3NJRWFPMVJnc3ZQQ0phSUo3VGZqbEJzTWxjeVRNLTlKaEJIQS1PZ1R6d196aEdlX1ZEOFAtRVhCMUpaeGhQOGhnQXhpdVBXQjQtNXdkdFNFSjFzdmxHeTZmLTJXaG4zaDJGU21MTEl5czhBMXJwcndpNVRySTRmY1hfUVNRUTJpRzlBWnVwb0Z4WEdEVE1zSDVVMHo3RV94dzMxNzNsRWxfT3NFejRlZ1V0eWFEMHRn0gHPAUFVX3lxTFBZR1ZZM0J2Yy1jaVBRSFcxTnBoWGZuOU9zaHY4QmZlR0VsdURPdDdITk1sSlZPWHRMX2tRekZLUVRJZFFiZTA5cnJBU0F2MV9GM3dzeEx2WFc5MWRuUm1lR040Z1RMc0lLdmlnNkVnVDZ4bnJ6WkVlV1Y1YWdMX2J0OThscG9EcnlGaWVQY043bV94OE5VQllzNmRiblZsYlpYSDktcWRibWt2VDNpdmpWVGRja1JiXzRBSWRQRk5faVN0YTg5RFdQcmtSWURGRQ?oc=5",
+        "publishedAt": "2026-12-24T19:32:00+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:32:00 PM IST"
+      },
+      {
+        "source": "Livemint",
+        "title": "Drought-hit rural households get 50 extra days of work",
+        "link": "https://www.livemint.com/news/india/droughthit-rural-households-get-50-extra-days-of-work-11798113485339.html",
+        "publishedAt": "2026-12-24T19:23:47+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:23:47 PM IST"
+      },
+      {
+        "source": "Business Standard",
+        "title": "Inflation risks deepen, but Indian economy remains resilient: RBI Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVkhPb29GbUZxbG96amU0ZXJ2aGlmbnhTTHktRk1WeXlnay1OTjJjOFFXcXZLaElXZXpsenhmenZJWGJaN1lQSTVVMjZVc0FqZTJmMHVsMVQ1TGd1WGs4NFgwbzE0cHpDNHVjZmJjZkpsdzZvUjZFampUeUFmak1ESUlQX3pjd2F3U0NET05IQktaaDQ5eWt6UUxWLWk1bl9VNEJGMldrUXZlNUM5SUQwM05IUktRSWRFX0t3bmQ5SWlfNmVBb3Q1VHpKUmc4aUliQUh4MS1B0gHbAUFVX3lxTFBibEhsSTVqYUJhZkJ4cTdKdzJHcVJPUkZ0TEN3azd6dFY1T3ZyMFM3dDFnbG5SVHgyU3p2SktEX3MzNFFRcFc5VHNqSzlMZENBa2ZZekhpXy1pdlVpejRqeEkxR2FqSXhNclFnOU95dGw4alNTcVdYRW1LcXJZRUo0NXhGQlBXTHRDSVBhR1JublE2RjdhSjdsZzQyOF9GS1R0TjYzYXByWEd6dEdCV2N1X3JIY0JRY0Q5THhoMXEyUFBJOC1QTFV3akFicVdfdU9oNERXeG9xZ3lIcw?oc=5",
+        "publishedAt": "2026-12-24T19:15:59+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:15:59 PM IST"
+      },
+      {
+        "source": "Business Standard",
+        "title": "Rhenium-detection gadgets not completely reliable: Consumer affairs secy",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbjlVLWdFR1V1eE5fbTZheFk3SUVjbVVNUFVJTjNGVFpvM1hNemtwVDJEZ3IweGs1RTVKOFZzeThJR19xU2RZT25fNnFkaEN4Wl9oeFB5UDc0dU11d1dnUGRnVkhZODV1XzJ2UktWNjZHeW9YTnRneVhYekVGdTVybmJoaEhvMFUtMDFNcE1UR29hMnpISVJmMWJYZElVc0JqNDNxaU9OV0I5TVJSNDJ2aHVrUzlPVTNTSkpUZEFmZ1V5UGs0SEw4QVN1TnZpV09lUVc1StIB2gFBVV95cUxNcWVUUXRwMkxuRTZVckxwSXMtbGRadU9ldGlzNXlibDJMZVhaaFFEWmI0M3Bla0t2VTY2VFhia2U5cDhiWWhyX2wzb29NU0FjNjNxbjJVZ1BxZ1RxaEs4bmtLRWZCMmpsUzU1OFJqekszYkpmaU44YmwtX3o0N1dLYlZORVBZTXh3bmtpclZPTnhaaWNNOGtNTEpaMWFMX3JPQTJHamowY2FYdl8xcGxZWEtWQmcyOTNyRjRCd21pRGN6NXlnVmtUdFN1WFUtcW5BV0gtcWJaWWd0UQ?oc=5",
+        "publishedAt": "2026-12-24T19:07:17+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:07:17 PM IST"
+      },
+      {
+        "source": "Livemint",
+        "title": "Who is Purvi Modi? Nirav Modi\u2019s sister gets pardon, turns CBI approver in 2 PNB fraud cases",
+        "link": "https://www.livemint.com/news/india/who-is-purvi-modi-nirav-modi-s-sister-gets-pardon-turns-cbi-approver-in-2-pnb-fraud-cases-11798117155526.html",
+        "publishedAt": "2026-12-24T19:07:16+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:07:16 PM IST"
+      },
+      {
+        "source": "Business Standard",
+        "title": "Sebi proposes tighter curbs on insider trading across all UPSI events",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNQZUl2VVpWajIydVZfdXhYVUZxOGxXV0NPTmduWkFNNWQ5RnJnUkxXaU5YdVk0MU1vX2VDTUJyWmpBWjRYOXFYZHpUSUVLTV9LeGtzSlhYRUM0V2szcUJNdzc1Mm5iRXNvYWpJRXpBSHhOZWxJbVQzRk5iYThwZTVOblQ2MkFyM2NremRlY3RkMmNmS3dNRmI5OEViQkFMVHF2MzE1VUgxTGhxZmVleEZYWmRkamtobHZzQXJlT0pBVnBsRlB0X0lDb3J2T1ZEUWfSAdcBQVVfeXFMTUNpVnd2NUdYb3BNdklSZXBqWkxYdWt1VlY3Z2VGNDhSUGVDZnFBN1RGZUtxbjZaTl9UMFpRU2FIelVUM0x3TVJqSXE1bTJ1cmRXUENZQVpZSHNYMXE3N2tadmRuVmo4Q3lPMDV4ZGh4dEJLRGp6bUtTX1RvSVRuTWlYZjF2QmtCUzNEeU1oVWVHcGZiTS1abUNaV3NrMmRBamFPT3d5eUFsNjJBQUNhMmtCT1NfekQ4bHlVMjNrV0ZBNGxZeFYzN1piSWZSWUJGM2tNbU1XUTA?oc=5",
+        "publishedAt": "2026-12-24T19:06:32+05:30",
+        "publishedAtLabel": "24 Dec 2026, 07:06:32 PM IST"
+      },
+      {
+        "source": "Livemint",
+        "title": "73 laptops worth  \u20b914.6 lakh remain locked since 2017, but security costs reach  \u20b953 lakh: What happened in Bareilly",
+        "link": "https://www.livemint.com/news/india/73-laptops-worth-rs-14-6-lakh-remain-locked-since-2017-but-security-costs-reach-rs-53-lakh-what-happened-in-bareilly-11798114596580.html",
+        "publishedAt": "2026-12-24T18:16:04+05:30",
+        "publishedAtLabel": "24 Dec 2026, 06:16:04 PM IST"
+      },
+      {
+        "source": "Livemint",
+        "title": "\u2018Ad spend zero, sales zero\u2019: Raghav Chadha flags Zomato, Swiggy fees in Rajya Sabha as quick-commerce bills climb",
+        "link": "https://www.livemint.com/news/india/ad-spend-zero-sales-zero-raghav-chadha-flags-zomato-swiggy-fees-in-rajya-sabha-as-quick-commerce-bills-climb-11798111557996.html",
+        "publishedAt": "2026-12-24T17:38:18+05:30",
+        "publishedAtLabel": "24 Dec 2026, 05:38:18 PM IST"
+      },
+      {
+        "source": "Livemint",
+        "title": "Western disturbance to bring rain, snow in northern India",
+        "link": "https://www.livemint.com/news/india/western-disturbance-to-bring-rain-snow-in-northern-india-11798111817420.html",
+        "publishedAt": "2026-12-24T17:37:31+05:30",
+        "publishedAtLabel": "24 Dec 2026, 05:37:31 PM IST"
+      },
+      {
+        "source": "Bloomberg Economics",
+        "title": "A \u00a34.5 Billion Surge in Gilt Futures Trading Puzzles Market",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
+        "publishedAt": "2026-12-24T17:09:33+05:30",
+        "publishedAtLabel": "24 Dec 2026, 05:09:33 PM IST"
+      },
+      {
+        "source": "Bloomberg Economics",
+        "title": "US-China trade truce",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
+        "publishedAt": "2026-12-24T16:15:01+05:30",
+        "publishedAtLabel": "24 Dec 2026, 04:15:01 PM IST"
+      },
+      {
+        "source": "Bloomberg Economics",
+        "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/ecb-having-lone-female-rate-setter-is-disgraceful--schnabel-says",
+        "publishedAt": "2026-12-24T15:13:29+05:30",
+        "publishedAtLabel": "24 Dec 2026, 03:13:29 PM IST"
       },
       {
         "source": "Bloomberg Economics",
@@ -291,81 +361,11 @@
         "publishedAtLabel": "24 Dec 2026, 02:00:56 PM IST"
       },
       {
-        "source": "Business Standard",
-        "title": "Bosch share price slips 11% on huge volume after 34% rally in one month",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanUyUmgzcmJDQTN1MlRhNG9KLWp6SHA1UlFCMXBYV1BlNklaUnIyamQ3ZkQ3NzVuc1FJSnEwQVlGeEYyUnZYRXdIb0JuQVBISXRhREJ5MmZaM0UzSEhJeVpwRlVMRDh4bHg4VjNZZXhSVWI1TW1rNlhNR3lBbHBja1hTc0QwbjRfZkNuSmxxRXdnT1kzVTF3aUJncjdkUkRFUXMtN0ZDVWpaNVQxS2JfOUp0eVR3MnRSdmdxa1B2a1FZLURWbUJqZTBLS3BvTlJIRFJ0a0ZB?oc=5",
-        "publishedAt": "2026-12-24T13:53:28+05:30",
-        "publishedAtLabel": "24 Dec 2026, 01:53:28 PM IST"
-      },
-      {
-        "source": "Business Standard",
-        "title": "Aeroflex Industries shares surge 8% on \u20b9200.53 crore expansion plan",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUVwcVlNZkZBOUpUR0NvVGtTcXFicEFwck5peEhfLWprV3d4S1Vhc3FVT3pmem42RzBwT3pfYy1pQm5XVzlfQWNSalA4blRDNG82bFdvNWFVeF9tOFZpU3l1VXhJVXNIV0lhNV9ocHRQQks2WXBicWxDQzFlNE9ZdDFmeVlYN05pVGtGX0dKNjNYd1J5M3FBb2NLVmIzdnE2MVJCTW42bVlkZUxlTXJPTzZTVlpJQXVqUzNIQVU2aWsxRlVPY25vbWM0eXLSAdIBQVVfeXFMUEtYWU5KVHJjMGp5UzMxeHZKenJMdTNQUnQ1OERRS1U3a3dLclMwRFVIZHNaMlYyY1Q3bXNBTURpNW1SVWNpemphZGtRSUNSelRNWUJzZDJ1dGhpRXJJOVlhT19GbGtqN0k0dUJ0T0xIdkp6clRaLUJrdUlnVUFsT1JabHBxTkNDcEIyU2RBY0RhQmNWM3QyZEpZVk1JVURLUkFRdUNOM0RjSXJXbmlrMEg1MTNQcy1MQzRoT2xlNmxZSDE1YnZzRHczZ3pjTXJneEtn?oc=5",
-        "publishedAt": "2026-12-24T13:22:41+05:30",
-        "publishedAtLabel": "24 Dec 2026, 01:22:41 PM IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Wellness, nutraceutical space gears up for a deal-making spree in 2027",
-        "link": "https://www.livemint.com/news/india/wellness-nutraceuticals-deals-acquisitions-india-11798054499543.html",
-        "publishedAt": "2026-12-24T13:12:35+05:30",
-        "publishedAtLabel": "24 Dec 2026, 01:12:35 PM IST"
-      },
-      {
-        "source": "Business Standard",
-        "title": "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaUV2bnNxbFY1TGZqRThPSHVEUkxJZzgyTnlCUlptbW1ILWtleUtoMW1heXkxMFJoZWJ1UVl1T2dhdGpzZjg2NmlMTUViVnRQaE9uOVhkcm5rakhJSG1EbXEtRXFjRWtNMzBBYmtTNE5idDVQS3hpX3dBY0VCVXN5NVB5bFp4Ukd3N0Z3TFE1Ql9OQS1MT3VtLVA4aUk3MmlFOElkb3pneEZQaVdCV056TW5yWG5pbzgtYURTQWZnRjZrN2FyX184RDlvQ3JDVW_SAdQBQVVfeXFMT3Jsbll1N2VkdkNNeks0bk0wZkhJMUlLUjRqZXltTGpDX0hJZW1BVUFpLU1laHpScS05Z3EyTVB4S0ZpZ2hOS2FHY0MyczVaaWczYi1VdTIwUjBkQjN2YmpNT2djUmhjVmxuTkpVR3JpbUlfYkZ2UWYwVTR5LXFvTzJpdzJJWXV4Q2Vza09TWUplNnlEelZ2OTZySkhhOHd0YXZFQ2VVODlaSkNJSzM5a1BnNC1jZWczdzVVTmVBNk5NbUtwUGdOcDJRbF9wTGNyYXozazA?oc=5",
-        "publishedAt": "2026-12-24T12:53:33+05:30",
-        "publishedAtLabel": "24 Dec 2026, 12:53:33 PM IST"
-      },
-      {
         "source": "Bloomberg Economics",
-        "title": "India Eases Foreign Investment Rules Tied to China, Neighbors",
+        "title": "India Eases Rules for Investments From China, Neighbors",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors",
         "publishedAt": "2026-12-24T12:40:05+05:30",
         "publishedAtLabel": "24 Dec 2026, 12:40:05 PM IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "FIITJEE in fresh trouble: Parents win  \u20b992 lakh refund case against coaching institute; here\u2019s what happened",
-        "link": "https://www.livemint.com/news/india/fiitjee-in-fresh-trouble-parents-win-92-lakh-refund-case-against-coaching-institute-here-s-what-happened-11798093738591.html",
-        "publishedAt": "2026-12-24T12:06:06+05:30",
-        "publishedAtLabel": "24 Dec 2026, 12:06:06 PM IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Sheikh Hasina\u2019s Bangladesh return plan: \u2018Gather at Tungipara by Dec 26\u2019; Dhaka warns against illegal entry",
-        "link": "https://www.livemint.com/news/world/sheikh-hasina-s-bangldesh-return-plan-gather-at-tungipara-by-dec-26-dhaka-warns-against-illegal-entry-11798089526127.html",
-        "publishedAt": "2026-12-24T11:14:23+05:30",
-        "publishedAtLabel": "24 Dec 2026, 11:14:23 AM IST"
-      },
-      {
-        "source": "Livemint",
-        "title": "Delhi fog: 70 flights cancelled, 16 delayed at IGI Airport as dense fog disrupts operations",
-        "link": "https://www.livemint.com/news/india/delhi-fog-70-flights-cancelled-16-delayed-at-igi-airport-as-dense-fog-disrupts-operations-11798088914620.html",
-        "publishedAt": "2026-12-24T10:45:49+05:30",
-        "publishedAtLabel": "24 Dec 2026, 10:45:49 AM IST"
-      },
-      {
-        "source": "Bloomberg Economics",
-        "title": "What Could Knock the Global Economy Off Course in 2027?",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
-        "publishedAt": "2026-12-24T10:30:17+05:30",
-        "publishedAtLabel": "24 Dec 2026, 10:30:17 AM IST"
-      },
-      {
-        "source": "Bloomberg Economics",
-        "title": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
-        "publishedAt": "2026-12-24T10:07:48+05:30",
-        "publishedAtLabel": "24 Dec 2026, 10:07:48 AM IST"
-      },
-      {
-        "source": "Bloomberg Economics",
-        "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-        "publishedAt": "2026-12-24T09:47:28+05:30",
-        "publishedAtLabel": "24 Dec 2026, 09:47:28 AM IST"
       }
     ],
     "sourcesAvailable": [
