@@ -667,6 +667,8 @@ const renderFinbertSection = (finbert) => {
     return;
   }
   const arrow = (label) => (label === 'positive' ? '▲' : label === 'negative' ? '▼' : '■');
+  // The pipeline falls back to a word list when FinBERT is unreachable.
+  setText('aiFinbertTitle', finbert.engine === 'FinBERT' ? 'News Sentiment (FinBERT)' : 'News Sentiment (keyword-based)');
   setText('aiFinbertNote', finbert.note || finbert.bias || '');
   setText('aiFinbertText', finbert.analysis || '');
   renderChipList('aiFinbertHeadlines', finbert.headlines.map((item) =>
@@ -726,7 +728,7 @@ const renderLiveSections = (snapshot) => {
     const pcrTone = openInterest.pcr > 1.2 ? 'positive' : openInterest.pcr < 0.8 ? 'negative' : '';
     setHtml('heroPcr', `<span class="${pcrTone}">${openInterest.pcr.toFixed(2)} (${pcrLabel})</span>`);
   }
-  setHtml('heroSignalNote', `Sentiment: ${openInterest.signals.divergenceSummary}. Resting sell interest: ${openInterest.signals.pressureLabel}. See <a href="#open-interest">Market Capitalization</a> for details.`);
+  setHtml('heroSignalNote', `${openInterest.signals.divergenceSummary}. Resting sell interest: ${openInterest.signals.pressureLabel}. See <a href="#open-interest">Market Capitalization</a> for details.`);
   setText('contributorsStamp', contributors.timestamp || '-');
   setText('openInterestStamp', openInterest.timestamp || '-');
   setText('blackScholesStamp', blackScholes.timestamp || '-');
@@ -1325,6 +1327,30 @@ const buildPositioningChanges = (strikes) => {
 
 const signalDirection = (value) => (value > 0 ? 1 : value < 0 ? -1 : 0);
 
+/* Names what was compared. "Aligned sentiment" read the same on a broad rally
+   and a broad selloff, and also when an input was simply missing. */
+const summariseSignals = ({
+  divergences, priceDirection, positioningDirection, breadthDirection, institutionalDirection,
+}) => {
+  if (divergences.length) {
+    return `Signals conflict: ${divergences.join('; ')}`;
+  }
+  if (!priceDirection) {
+    return 'Signals: Nifty flat, nothing to compare';
+  }
+  const agreeing = [
+    ['breadth', breadthDirection],
+    ['options', positioningDirection],
+    ['FII/DII', institutionalDirection],
+  ].filter(([, direction]) => direction === priceDirection).map(([name]) => name);
+  if (!agreeing.length) {
+    return 'Signals: not enough data to compare';
+  }
+  const names = ['price', ...agreeing];
+  const list = `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+  return `Signals agree: ${list} ${names.length === 2 ? 'both' : 'all'} point ${priceDirection > 0 ? 'up' : 'down'}`;
+};
+
 const buildOpenInterestSignals = ({ openInterest, contributors, fiiDii, indexSummary }) => {
   const priceDirection = signalDirection(indexSummary.percentChange);
   const positioningDirection = signalDirection(openInterest.positioning.netPositioningChange);
@@ -1367,17 +1393,14 @@ const buildOpenInterestSignals = ({ openInterest, contributors, fiiDii, indexSum
     return current.rupees > best.rupees ? current : best;
   }, null);
 
-  const divergenceSummary = divergences.length
-    ? divergences[0]
-    : 'Aligned sentiment';
+  const divergenceSummary = summariseSignals({
+    divergences, priceDirection, positioningDirection, breadthDirection, institutionalDirection,
+  });
   const pressureLabel = topTrap?.label || 'None near spot';
   const pressureTone = topTrap?.tone || '';
   const noteParts = [];
 
   noteParts.push(divergenceSummary);
-  if (divergences.length > 1) {
-    noteParts.push(`${divergences.length} divergences active`);
-  }
   if (topTrap) {
     noteParts.push(`Largest resting sell interest at the touch: ${topTrap.label}`);
   }
