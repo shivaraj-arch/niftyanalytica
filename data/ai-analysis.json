@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:01:39.131800+05:30",
+  "generatedAt": "2027-01-01T20:02:37.343309+05:30",
   "agent": "AggregatorAgent",
   "pipeline": [
     "nifty_analysis_agent",
@@ -7,13 +7,13 @@
     "AggregatorAgent"
   ],
   "marketSession": {
-    "phase": "open",
+    "phase": "post-close",
     "holiday": null,
-    "clock": "3:01 PM",
+    "clock": "8:01 PM",
     "date": "Friday, 01 January 2027",
     "opens": "9:15 AM",
     "closes": "3:30 PM",
-    "minutes_to_close": 28
+    "minutes_to_close": 0
   },
   "model": "gemini-robotics-er-2-preview",
   "requestedModel": "gemini-robotics-er-2-preview",
@@ -21,223 +21,225 @@
     "gemini-robotics-er-2-preview"
   ],
   "status": "ok",
-  "summary": "Nifty Analysis Agent\n\n### **Nifty 50 Market Update**\n\nAs of 3:01 PM IST the Nifty 50 was at 25,299.1, down marginally by 10.80 points or 0.04% from its previous close of 25,309.9. After opening weaker at 25,206.3, the index has navigated a trading range so far between a low of 25,138.8 and a high of 25,339.95. Market breadth remains almost evenly balanced but slightly favors the bears with 23 advances to 27 declines.\n\n* **Top Gainers so far:** Auto and banking majors are holding the index up, led by **Eicher Motors** (+4.82% to 8,894.50), **Axis Bank** (+1.42% to 1,421.60), **Maruti Suzuki** (+1.39% to 13,057.00), and **Tata Motors** (+1.36% to 249.75).\n* **Top Losers so far:** Under pressure are insurers and logistics providers, with **SBI Life Insurance** (-2.89% to 1,675.10), **Adani Ports** (-1.98% to 1,821.30), and **Cipla** (-1.57% to 1,484.60) leading the declines.\n\n---\n\n### **Market Triggers & News Headlines**\n\n* **Crude Oil Headwinds:** The foremost trigger for today's early sell-off and cautious recovery has been the sharp spike in international oil prices, with Brent crude climbing to around $90.15 per barrel. Since India relies heavily on energy imports, this rapid advance poses a risk of importing inflation and widening the current account deficit.\n* **Holiday-Induced Isolation:** Because almost all major global financial hubs are shut for the New Year's Day holiday, the Indian bourses (which remain open for regular trade) are operating largely on domestic institutional triggers, localized volume trends, and active corporate announcements.\n* **Corporate Actions:** Automakers are in the spotlight as they release their December monthly sales figures, showing resilient numbers across commercial vehicles. In other developments, Vedanta Aluminium's multi-crore buyback program has officially opened today. Institutional and FII/DII fund flow dynamics are also closely watched as they dictate the next directional move into the final hour of trading.\n\n---\n\n### Global setup\n- Negative US closes and index futures sliding over 1% imply cautious, downward-slanted sentiment for the stretch into today's close.\n- Risk-off sentiment is heavily visible in commodity spikes: Crude Oil rose to $80.64, Brent to $90.15, Gold to $3,588.90, and Dollar Index to 107.44.\n- Overnight ADR action presents a mixed start: HDFC Bank (+1.58%) and Infosys (+0.68%) rose, while Dr Reddy's fell (-0.69%).\n\nNifty Flow Agent\n\n### **Global and Macroeconomic Context**\nThe first trading session of 2027 commenced under the shadow of intensifying global geopolitical developments and surging energy prices. \n* **Oil & Commodities Shock:** Global Brent crude oil prices spiked **6.91% to $90.15 per barrel** in response to rising anxieties surrounding potential U.S. airstrikes in the Middle East. Gold (+1.56% to $3,588.90) and Copper (+9.97% to $6.03) also saw pronounced upward moves.\n* **Overnight U.S. Benchmarks:** Wall Street closed in the red during the previous session, with the Dow Jones (-0.88%), S&P 500 (-0.90%), and Nasdaq (-0.96%) retreating as inflation worries and the spike in yields dampened sentiment.\n* **ADR Indicators:** Indian ADRs displayed resilient pockets overnight. **HDFC Bank** gained +1.58% and **Infosys** edged up +0.68%, whereas **Dr. Reddy's** declined -0.69%.\n\n---\n\n### **Domestic Market Status & Headlines**\nIndian benchmark indices opened the New Year on a bearish note, reflecting global risk-off cues, before displaying intraday recovery. \n\n* **Nifty 50 Status:** As of 3:01 PM IST the Nifty 50 was at **25,311.15**. The index originally opened weaker, dropping to a low of 25,201.20 in morning trade, but has since stabilized and clawed back most of its early losses to trade virtually flat.\n* **Corporate Headlines:** **Eicher Motors** led the Nifty gainers list in afternoon trade, jumping over 3.7%. \n\n---\n\n### **Institutional Flows (FII/DII)**\n\n* **Today\u2019s Flows (January 01, 2027):** \n  Because the live market session is still active and has not concluded, official provisional cash-market flows for **January 01, 2027** are **not published yet**.\n\n* **Previous Session Flows (December 31, 2026):** \n  To close out the prior calendar year, both foreign and domestic institutional investors acted as supportive net buyers. These figures are confirmed via the National Stock Exchange (NSE) API:\n  * **Foreign Institutional Investors (FII/FPI):** Net **Buyers** of **+\u20b91,492.62 crore** *(Gross Purchases: \u20b98,812.41 crore; Gross Sales: \u20b97,319.79 crore)*.\n  * **Domestic Institutional Investors (DII):** Net **Buyers** of **+\u20b91,282.50 crore** *(Gross Purchases: \u20b914,878.33 crore; Gross Sales: \u20b913,595.83 crore)*.\n\nAggregator Agent\n\n### **Indian Market Executive Summary**\n\nAs of 3:01 PM IST the Nifty 50 was at 25,299.1, down marginally by 10.80 points (0.04%). In this first session of 2027, the index has navigated a recovery from an early low of 25,138.8, driven by localized triggers while major global financial hubs remain closed for the New Year's Day holiday. \n\n**Global Setup vs. Flows:**\nOvernight risk-off sentiment was visible in sharp commodity spikes, with Brent crude climbing to $90.15 per barrel and gold to $3,588.90, alongside falling U.S. futures and indices. Mixed overnight ADR actions saw HDFC Bank (+1.58%) and Infosys (+0.68%) rise while Dr Reddy\u2019s fell (-0.69%). While these global headwinds and currency depreciation to 93.50 against the USD initially dragged indices lower, domestic buyers staged a partial clawback. Reconciling these moves against institutional action, provisional cash-market flows for January 01, 2027 are not published yet. However, in the prior session on December 31, 2026, both institutional classes were supportive net buyers, with FIIs purchasing +\u20b91,492.62 crore and DIIs buying +\u20b91,282.50 crore.\n\n**Key Stock Movers:**\nAuto majors cushioned the index, led by Eicher Motors (+4.82%) and Maruti Suzuki (+1.39%) amid positive monthly commercial vehicle sales data. In contrast, SBI Life Insurance (-2.89%) and Adani Ports (-1.98%) underperformed.",
-  "executiveSummary": "### **Indian Market Executive Summary**\n\nAs of 3:01 PM IST the Nifty 50 was at 25,299.1, down marginally by 10.80 points (0.04%). In this first session of 2027, the index has navigated a recovery from an early low of 25,138.8, driven by localized triggers while major global financial hubs remain closed for the New Year's Day holiday. \n\n**Global Setup vs. Flows:**\nOvernight risk-off sentiment was visible in sharp commodity spikes, with Brent crude climbing to $90.15 per barrel and gold to $3,588.90, alongside falling U.S. futures and indices. Mixed overnight ADR actions saw HDFC Bank (+1.58%) and Infosys (+0.68%) rise while Dr Reddy\u2019s fell (-0.69%). While these global headwinds and currency depreciation to 93.50 against the USD initially dragged indices lower, domestic buyers staged a partial clawback. Reconciling these moves against institutional action, provisional cash-market flows for January 01, 2027 are not published yet. However, in the prior session on December 31, 2026, both institutional classes were supportive net buyers, with FIIs purchasing +\u20b91,492.62 crore and DIIs buying +\u20b91,282.50 crore.\n\n**Key Stock Movers:**\nAuto majors cushioned the index, led by Eicher Motors (+4.82%) and Maruti Suzuki (+1.39%) amid positive monthly commercial vehicle sales data. In contrast, SBI Life Insurance (-2.89%) and Adani Ports (-1.98%) underperformed.",
-  "bias": "Bullish",
+  "summary": "Nifty Analysis Agent\n\n### **Nifty 50 Market Brief \u2014 Session Close (01 January 2027)**\n\nThe Indian benchmark equity indices closed the first trading session of the year slightly lower, displaying resilient recovery from steeper morning losses caused by surging oil prices and global uncertainty. \n\n* **Nifty 50:** Closed at **25,275.50**, down **34.40 points (-0.14%)**. It oscillated between an intraday low of 25,138.80 and a high of 25,339.95.\n* **Advance/Decline Ratio:** Out of the Nifty 50 constituents, **21 stocks advanced**, **28 declined**, and **1 remained unchanged**.\n\n---\n\n### **Sectoral Highlights & Stock Movers**\n\n* **Auto Sector Resilient:** A robust performance in automobile stocks\u2014cushioned by strong December sales numbers\u2014lifted the sentiment. **Eicher Motors** was the top index gainer, jumping **4.25% to \u20b98,846.00**. **Maruti Suzuki** also posted gains of **0.95% to \u20b913,000.00**.\n* **FMCG & Banking Support:** Defensive buying in **Nestle India (+2.04% to \u20b91,310.00)** and a positive run in **Axis Bank (+1.53% to \u20b91,423.20)** prevented a deeper index pullback. \n* **Laggards:** Financial services and healthcare felt the pressure. **SBI Life Insurance (-2.74% to \u20b91,677.70)**, **Adani Ports (-2.16% to \u20b91,817.90)**, and **Cipla (-1.74% to \u20b91,482.10)** emerged as the primary losers. \n\n---\n\n### **Key Financial Headlines & Market Drivers**\n\n1. **Surging Crude & Geopolitical Pressures:** Overnight Brent crude oil prices spiked over 6.91% to open above **$90 per barrel**. Geopolitical tension between the US and Iran was the primary driver, putting early-session pressure on import-dependent Indian indices. \n2. **Robust GST Inflows Cushion Blow:** Deeper downsides were restricted as domestic economic indicators continued to demonstrate strength. Gross GST collections for December recorded a stellar **24% year-on-year increase to over \u20b92.16 lakh crore**.\n3. **Thin Holiday Volumes:** High volatility was accentuated by thin trading volumes, with key Western and Asian stock markets closed today for the New Year's Day holiday.\n4. **Institutional Activity:** Both domestic and foreign institutional flows remained a critical driver today. Note that the precise buy/sell figures for FIIs and DIIs are provided by our dedicated institutional flows feed.\n\n---\n\n### **Global setup**\n- US indices closed lower (Dow -0.88%, Nasdaq -0.96%) and futures declined over 1.1%, indicating cautious undercurrents for the next Indian session.\n- Commodities rallied as Brent oil opened at $90.15 (+6.91%) and Gold surged 1.56% to $3,588.90, alongside Dollar Index strength (+0.42% to 107.44).\n- ADR Line: HDFC Bank (+1.58%) and Infosys (+0.68%) gained, contrasting with a dip in Dr Reddy's (-0.69%), showing divergence across key heavyweights.\n\nNifty Flow Agent\n\n### **Market Flow and Financial Analysis: Trade Date \u2014 January 1, 2027**\n\nThis report provides a detailed breakdown of institutional flow, Indian stock market action, and global cues following the close of the trading session on **Friday, January 1, 2027**.\n\n---\n\n### **1. Institutional Flow (FII/DII Data)**\n* **Trade Date:** January 1, 2027  \n* **Source:** NSE API\n\nInstitutional activity on the first day of 2027 was subdued with both domestic and foreign institutions acting as net sellers:\n\n| Category | Buy Value (\u20b9 Cr) | Sell Value (\u20b9 Cr) | Net Value (\u20b9 Cr) | Action |\n| :--- | :---: | :---: | :---: | :---: |\n| **DII (Domestic Institutional Investors)** | 9,280.52 | 10,496.13 | **-1,215.61** | **Net Sellers** |\n| **FII/FPI (Foreign Portfolio Investors)** | 1,312.25 | 1,995.90 | **-683.65** | **Net Sellers** |\n| **Total Institutional Flow** | **10,592.77** | **12,492.03** | **-1,899.26** | **Net Outflow** |\n\n---\n\n### **2. Indian Market Highlights & Sector Analysis**\nThe Indian equity market started the year on a quiet, slightly negative note, ending the New Year's Day session with marginal losses. \n* **Nifty 50:** Settled at **25,275.50**, down **34.40 points (-0.14%)**.\n* **BSE Sensex:** Ended at **82,154.55**, down **94.64 points (-0.12%)**.\n\n#### **Key Drivers & Themes:**\n* **West Asia Geopolitical Tension & Crude Spike:** Oil-sensitive stocks faced heat as Brent Crude spiked over 6% to top **$90 per barrel** due to escalating conflicts in Iran. This raised concerns about inflation and India\u2019s trade deficit, keeping the overall market under pressure.\n* **Solo Session:** The Indian market traded alone on January 1, while key international financial centers (Wall Street, London, Tokyo, Shanghai) remained closed for the New Year's holiday. \n\n#### **Top Moving Sectors & Stocks:**\n* **Auto Sector (Nifty Auto +0.51%):** Emerged as the leading sector. **Eicher Motors** rallied **+4.25%** to an all-time high following strong December sales figures.\n* **FMCG Sector (+0.40%):** Outperformed as a defensive play; **Nestle India** gained **+2.04%**.\n* **Major Drags:** **Nifty Realty (-0.97%)**, **Nifty PSU Bank (-0.96%)**, and **Nifty IT (-0.65%)** led the losses. **SBI Life Insurance (-2.74%)** and **Adani Ports (-2.16%)** were among the top Nifty losers.\n\n---\n\n### **3. Global Cues & ADR Analysis**\n* **Overnight US Action:** Before going into the New Year's holiday, Wall Street fell about 0.90% with the **S&P 500 VIX rising 5.17% to 17.69**, highlighting increased risk aversion.\n* **Commodity Markets:** Extreme volatility in commodities. Aside from Crude jumping past $90, **Gold (+1.56% to $3,588.90)** and **Copper (+9.97% to $6.03)** rose sharply.\n* **Indian ADR Performance:** Despite the weak closes on Wall Street, Indian ADRs held up firmly overnight:\n  * **HDFC Bank ADR (HDB):** **+1.58%**\n  * **Infosys ADR (INFY):** **+0.68%**\n  * **ICICI Bank ADR (IBN):** **+0.11%**\n  * **Dr Reddy's ADR (RDY):** **-0.69%**\n\n---\n\n### **Summary Outlook**\nWhile institutional outflows of **\u20b91,899.26 crore** combined with a surging Crude price present a headwind for the rupee (depreciating to **93.56/93.90** limits) and domestic inflation, the relative resilience of Indian ADRs and strong December sales in the auto sector provide pockets of strength. The focus for next week will return to how global markets absorb the West Asian geopolitical risk when they reopen.\n\nAggregator Agent\n\nOn January 1, 2027, the Nifty 50 kicked off the year with a marginal loss of 0.14% to close at 25,275.50, while the Sensex shed 0.12% to end at 82,154.55. In a thin-volume solo session with major global markets closed for New Year\u2019s Day, Indian indices recovered from steeper morning lows triggered by geopolitical friction. \n\n**Global Setup vs. Flows:**\nOvernight risk aversion dragged Wall Street down by approximately 0.90%, while escalating US-Iran tensions caused Brent crude oil to spike above $90 per barrel. Domestic institutional flow reflected this caution; on the trade date of January 1, 2027, both DIIs (net sell of \u20b91,215.61 crore) and FIIs (net sell of \u20b9683.65 crore) were net sellers, leading to a total institutional outflow of \u20b91,899.26 crore. However, in a surprising divergence, key Indian ADRs held up firmly overnight, with HDFC Bank (+1.58%) and Infosys (+0.68%) showcasing resilient underlying strength.\n\n**Key Domestic Drivers:**\nStrong domestic economic indicators cushioned the index. Gross December GST collections grew 24% year-on-year to over \u20b92.16 lakh crore, alongside robust December auto sales. Consequently, Eicher Motors spearheaded the gainers, rallying 4.25% to \u20b98,846.00, while SBI Life Insurance (-2.74%) and Adani Ports (-2.16%) acted as the primary drags.",
+  "executiveSummary": "On January 1, 2027, the Nifty 50 kicked off the year with a marginal loss of 0.14% to close at 25,275.50, while the Sensex shed 0.12% to end at 82,154.55. In a thin-volume solo session with major global markets closed for New Year\u2019s Day, Indian indices recovered from steeper morning lows triggered by geopolitical friction. \n\n**Global Setup vs. Flows:**\nOvernight risk aversion dragged Wall Street down by approximately 0.90%, while escalating US-Iran tensions caused Brent crude oil to spike above $90 per barrel. Domestic institutional flow reflected this caution; on the trade date of January 1, 2027, both DIIs (net sell of \u20b91,215.61 crore) and FIIs (net sell of \u20b9683.65 crore) were net sellers, leading to a total institutional outflow of \u20b91,899.26 crore. However, in a surprising divergence, key Indian ADRs held up firmly overnight, with HDFC Bank (+1.58%) and Infosys (+0.68%) showcasing resilient underlying strength.\n\n**Key Domestic Drivers:**\nStrong domestic economic indicators cushioned the index. Gross December GST collections grew 24% year-on-year to over \u20b92.16 lakh crore, alongside robust December auto sales. Consequently, Eicher Motors spearheaded the gainers, rallying 4.25% to \u20b98,846.00, while SBI Life Insurance (-2.74%) and Adani Ports (-2.16%) acted as the primary drags.",
+  "bias": "Neutral",
   "keyLevels": [
-    "3:01 PM IST 25,299.1"
+    "Close 25,275.50"
   ],
   "watchlist": [],
   "headlines": [
-    "### **Market Triggers & News Headlines**",
-    "### **Domestic Market Status & Headlines**",
-    "* **Corporate Headlines:** **Eicher Motors** led the Nifty gainers list in afternoon trade, jumping over 3.7%."
+    "### **Key Financial Headlines & Market Drivers**",
+    "**Surging Crude & Geopolitical Pressures:** Overnight Brent crude oil prices spiked over 6.91% to open above **$90 per barrel**. Geopolitical tension between the US and Iran was the primary driver, putting early-session pressure on import-dependent Indian indices.",
+    "**Robust GST Inflows Cushion Blow:** Deeper downsides were restricted as domestic economic indicators continued to demonstrate strength. Gross GST collections for December recorded a stellar **24% year-on-year increase to over \u20b92.16 lakh crore**.",
+    "**Thin Holiday Volumes:** High volatility was accentuated by thin trading volumes, with key Western and Asian stock markets closed today for the New Year's Day holiday.",
+    "**Institutional Activity:** Both domestic and foreign institutional flows remained a critical driver today. Note that the precise buy/sell figures for FIIs and DIIs are provided by our dedicated institutional flows feed."
   ],
   "globalTape": {
-    "updatedAt": "2027-01-01T09:30:05.788Z",
+    "updatedAt": "2027-01-01T14:30:06.074Z",
     "items": [
       {
         "label": "Dow 30 (Close)",
         "last": 49520.8,
         "changePercent": -0.88,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "S&P 500 (Close)",
         "last": 7265.61,
         "changePercent": -0.9,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Nasdaq Composite (Close)",
         "last": 24493.2,
         "changePercent": -0.96,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "FTSE 100 (Close)",
         "last": 10960.3,
         "changePercent": 0.11,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "DAX (Close)",
         "last": 26585.1,
         "changePercent": 0.35,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Nikkei 225 (Close)",
         "last": 61060.5,
         "changePercent": 0.5,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Shanghai Composite (Close)",
         "last": 3610.97,
         "changePercent": 0.76,
         "source": "SGX Nifty / Indices",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Dow 30 Futures (Close)",
         "last": 49730,
         "changePercent": -1.16,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "S&P 500 Futures (Close)",
         "last": 7306,
         "changePercent": -1.16,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Nasdaq 100 Futures (Close)",
         "last": 27471,
         "changePercent": -1.25,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "FTSE 100 Futures (Close)",
         "last": 10959.5,
         "changePercent": -0.06,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "DAX Futures (Close)",
         "last": 26779,
         "changePercent": 0.18,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "US Dollar Index (Close)",
         "last": 107.44,
         "changePercent": 0.42,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "S&P 500 VIX (Close)",
         "last": 17.69,
         "changePercent": 5.17,
         "source": "SGX Nifty / Futures",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Gold (Close)",
         "last": 3588.9,
         "changePercent": 1.56,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Silver (Close)",
         "last": 42.54,
         "changePercent": 4.86,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Copper (Close)",
         "last": 6.026,
         "changePercent": 9.97,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Crude Oil (Close)",
         "last": 80.64,
         "changePercent": 5.61,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Brent Oil (Open)",
         "last": 90.15,
         "changePercent": 6.91,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Natural Gas (Close)",
         "last": 2.697,
         "changePercent": -1.86,
         "source": "SGX Nifty / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "EUR/USD (Close)",
         "last": 1.054,
         "changePercent": 0,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "USD/JPY (Close)",
         "last": 162.97,
         "changePercent": 0.33,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "GBP/USD (Close)",
         "last": 1.2675,
         "changePercent": 0.04,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "USD/CHF (Close)",
         "last": 0.8749,
         "changePercent": 0.07,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "USD/CAD (Close)",
         "last": 1.4464,
         "changePercent": -0.03,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "AUD/USD (Close)",
         "last": 0.6475,
         "changePercent": 0.02,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "USD/CNY (Close)",
         "last": 6.6659,
         "changePercent": 0.06,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
-        "label": "USD/INR (Open)",
-        "last": 93.635,
-        "changePercent": 0.17,
+        "label": "USD/INR (Close)",
+        "last": 93.555,
+        "changePercent": 0.09,
         "source": "SGX Nifty / Currencies",
-        "updatedAt": "2027-01-01T09:30:05.648Z"
+        "updatedAt": "2027-01-01T14:30:05.619Z"
       },
       {
         "label": "Bitcoin BTC.CM= (Open)",
-        "last": 49468.1,
-        "changePercent": 0.57,
+        "last": 49110.85,
+        "changePercent": -0.16,
         "source": "CNBC / Commodities",
-        "updatedAt": "2027-01-01T09:30:05.788Z"
+        "updatedAt": "2027-01-01T14:30:06.055Z"
       },
       {
         "label": "Infosys INFY (Close)",
@@ -245,7 +247,7 @@
         "changePercent": 0.68,
         "extendedChangePercent": 0.08,
         "source": "CNBC / ADR",
-        "updatedAt": "2027-01-01T09:30:05.773Z"
+        "updatedAt": "2027-01-01T14:30:06.074Z"
       },
       {
         "label": "Wipro WIT (Close)",
@@ -253,7 +255,7 @@
         "changePercent": 0,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2027-01-01T09:30:05.773Z"
+        "updatedAt": "2027-01-01T14:30:06.074Z"
       },
       {
         "label": "HDFC Bank HDB (Close)",
@@ -261,7 +263,7 @@
         "changePercent": 1.58,
         "extendedChangePercent": 0.04,
         "source": "CNBC / ADR",
-        "updatedAt": "2027-01-01T09:30:05.773Z"
+        "updatedAt": "2027-01-01T14:30:06.074Z"
       },
       {
         "label": "ICICI Bank IBN (Close)",
@@ -269,7 +271,7 @@
         "changePercent": 0.11,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2027-01-01T09:30:05.773Z"
+        "updatedAt": "2027-01-01T14:30:06.074Z"
       },
       {
         "label": "Dr Reddy's RDY (Close)",
@@ -277,7 +279,7 @@
         "changePercent": -0.69,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2027-01-01T09:30:05.773Z"
+        "updatedAt": "2027-01-01T14:30:06.074Z"
       },
       {
         "label": "MakeMyTrip MMYT (Close)",
@@ -285,75 +287,80 @@
         "changePercent": -0.87,
         "extendedChangePercent": 0,
         "source": "CNBC / ADR",
-        "updatedAt": "2027-01-01T09:30:05.773Z"
+        "updatedAt": "2027-01-01T14:30:06.074Z"
       }
     ]
   },
   "marketSignals": {
-    "positioningLabel": "Put-side hedge build",
-    "positioningStrike": 25200,
+    "positioningLabel": "Bullish positioning build",
+    "positioningStrike": 25000,
     "divergenceSummary": "Aligned sentiment",
     "divergenceCount": 0,
-    "trapRiskLabel": "No clear trap",
-    "fiiNetCrores": 1492.62,
-    "diiNetCrores": 1282.5,
+    "trapRiskLabel": "Upside trap @ 25400",
+    "fiiNetCrores": -683.65,
+    "diiNetCrores": -1215.61,
     "tradedValueCrores": 0.0,
-    "spot": 25304.7
+    "spot": 25275.5
   },
   "finbert": {
     "model": "lexicon-fallback",
     "engine": "Lexicon (offline)",
-    "bias": "Bullish",
-    "note": "Moderately positive news tone",
-    "analysis": "Recent market news shows a moderately positive news tone, with most headlines leaning supportive. The most supportive headline: \"KPI Green jumps 8% on order win from NTPC, BCCL; still 45% below 52-wk high\". The most cautious headline: \"Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal\".",
+    "bias": "Neutral",
+    "note": "Mixed, broadly neutral news tone",
+    "analysis": "Recent market news shows a mixed, broadly neutral news tone, with supportive and cautious headlines roughly balanced. The most supportive headline: \"RBI Chief Sees Limited Hit to India\u2019s Growth From Rate Hike\". The most cautious headline: \"Peru Inflation Exceeds All Forecasts After Surprise Rate Hold\".",
     "headlines": [
       {
-        "title": "KPI Green jumps 8% on order win from NTPC, BCCL; still 45% below 52-wk high",
-        "label": "positive",
-        "sentiment": "Strongly positive"
-      },
-      {
-        "title": "Sai Silks shares soar over 15% as Q3 FY27 turnover jumps 42% to \u20b9586 crore",
-        "label": "positive",
-        "sentiment": "Strongly positive"
-      },
-      {
-        "title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+        "title": "Did Putin undergo cosmetic surgery or get cheek fillers? Russian president\u2019s New Year appearance sparks buzz",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "NSE to introduce corporate bond index futures on Bharat Bond Index",
+        "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+        "label": "negative",
+        "sentiment": "Strongly negative"
+      },
+      {
+        "title": "Sunil Kumar Singh takes charge as CBDT chairman ahead of Union budget",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
-        "label": "positive",
-        "sentiment": "Strongly positive"
-      },
-      {
-        "title": "Steel Strips Wheels shares rally over 9% as December sales hit record high",
-        "label": "positive",
-        "sentiment": "Strongly positive"
-      },
-      {
-        "title": "Eicher Motors shares spurt 5%, hit new peak on best-ever monthly sales",
+        "title": "Govt brings 255 iron and steel units under carbon market compliance norms",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "Mint explainer: why TReDS platforms are bringing in a second layer of financiers",
+        "title": "Sebi withdraws additional disclosure framework for FPIs, ODI subscribers",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "\u20b999,446 crore scheme, 3.5 crore jobs: PM Modi to distribute 71,000 appointment letters on Jan 2; check venues, timings",
+        "title": "How does India plan to tackle cyber threats and digital fraud? RBI Governor says, 'We have put in...'",
         "label": "neutral",
         "sentiment": "Neutral"
       },
       {
-        "title": "What will Delimitation Commission do? Who are the members and what's the controversy? Explained",
+        "title": "BCRC seeks inflation-linked payouts, higher commissions for BC agents",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "Tandhan Energies Ltd Announcements",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "QSF settles Sebi case over alleged delay in FPI disclosure for \u20b927.63 lakh",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "Bank of Maharashtra receives bomb threat; Amitabh Bachchan's Jalsa, Maharashtra CM's office and Assembly also named",
+        "label": "neutral",
+        "sentiment": "Neutral"
+      },
+      {
+        "title": "YouTuber surprised by Indians working late at night in Hyderabad, compares it with work culture in US. Watch",
         "label": "neutral",
         "sentiment": "Neutral"
       },
@@ -374,11 +381,6 @@
       },
       {
         "title": "Japan\u2019s Takaichi Vows to Boost Economy Through Fiscal Policy",
-        "label": "positive",
-        "sentiment": "Strongly positive"
-      },
-      {
-        "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
         "label": "positive",
         "sentiment": "Strongly positive"
       }
